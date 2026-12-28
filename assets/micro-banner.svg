@@ -3,6 +3,25 @@
     <clipPath id="micro-clip">
       <rect x="0" y="0" width="840" height="204" rx="18" />
     </clipPath>
+    <linearGradient id="edge-mask-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#000000" />
+      <stop offset="10%" stop-color="#ffffff" />
+      <stop offset="90%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#000000" />
+    </linearGradient>
+    <mask id="bg-edge-fade">
+      <rect x="0" y="0" width="840" height="204" fill="url(#edge-mask-grad)" />
+    </mask>
+    <radialGradient id="micro-glow" cx="44%" cy="56%" r="54%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.13" />
+      <stop offset="48%" stop-color="#ffffff" stop-opacity="0.035" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="micro-wave-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.06" />
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.015" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
       .hairline {
@@ -18,6 +37,11 @@
       .mb-inner { animation-delay: 0.28s; }
       .mb-center { animation-delay: 0.42s; }
 
+      /* Seamless AmbientSoundwaves drifts */
+      .wave-a { animation: wave-shift-420 6.8s linear infinite; }
+      .wave-b { animation: wave-shift-280-rev 8.4s linear infinite; }
+      .wave-c { animation: wave-shift-210 5.6s linear infinite; }
+
       @keyframes slide-bar {
         0% { transform: translateX(-220px); }
         100% { transform: translateX(860px); }
@@ -26,8 +50,20 @@
         from { transform: scaleY(0.55); }
         to { transform: scaleY(1); }
       }
+      @keyframes wave-shift-420 {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(-420px); }
+      }
+      @keyframes wave-shift-280-rev {
+        0% { transform: translateX(-280px); }
+        100% { transform: translateX(0); }
+      }
+      @keyframes wave-shift-210 {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(-210px); }
+      }
       @media (prefers-reduced-motion: reduce) {
-        .hairline, .micro-bar {
+        .hairline, .micro-bar, .wave-a, .wave-b, .wave-c {
           animation: none !important;
           transform: none !important;
         }
@@ -39,8 +75,21 @@
   <!-- Studio-black outer card (Micro design system, borderless) -->
   <rect x="0" y="0" width="840" height="204" rx="18" fill="#08080a" />
 
-  <!-- Subtle top hairline sweep -->
+  <!-- AmbientSoundwaves backdrop + subtle top hairline sweep -->
   <g clip-path="url(#micro-clip)">
+    <g mask="url(#bg-edge-fade)">
+      <rect x="0" y="0" width="840" height="204" fill="url(#micro-glow)" />
+      <g class="wave-a">
+        <path d="M0 102 Q105 58 210 102 T420 102 T630 102 T840 102 T1050 102 T1260 102 T1470 102 T1680 102 L1680 204 L0 204 Z" fill="url(#micro-wave-fill)" />
+        <path d="M0 102 Q105 58 210 102 T420 102 T630 102 T840 102 T1050 102 T1260 102 T1470 102 T1680 102" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1.4" />
+      </g>
+      <g class="wave-b">
+        <path d="M0 114 Q70 82 140 114 T280 114 T420 114 T560 114 T700 114 T840 114 T980 114 T1120 114 T1260 114 T1400 114 T1540 114 T1680 114" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.1" />
+      </g>
+      <g class="wave-c">
+        <path d="M0 92 Q52.5 70 105 92 T210 92 T315 92 T420 92 T525 92 T630 92 T735 92 T840 92 T945 92 T1050 92 T1155 92 T1260 92 T1365 92 T1470 92 T1575 92 T1680 92" fill="none" stroke="#ffffff" stroke-opacity="0.09" stroke-width="0.9" />
+      </g>
+    </g>
     <rect class="hairline" x="0" y="0" width="220" height="2" rx="1" fill="#ffffff" opacity="0.35" />
   </g>
 

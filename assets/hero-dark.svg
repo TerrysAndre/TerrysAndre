@@ -6,6 +6,40 @@
     <clipPath id="caption-clip">
       <rect x="646" y="168" width="192" height="24" />
     </clipPath>
+    <linearGradient id="edge-mask-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#000000" />
+      <stop offset="11%" stop-color="#ffffff" />
+      <stop offset="89%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#000000" />
+    </linearGradient>
+    <mask id="bg-edge-fade">
+      <rect x="0" y="0" width="840" height="228" fill="url(#edge-mask-grad)" />
+    </mask>
+    <radialGradient id="tanya-glow" cx="28%" cy="46%" r="52%">
+      <stop offset="0%" stop-color="#3478f6" stop-opacity="0.15" />
+      <stop offset="52%" stop-color="#3478f6" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#3478f6" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="micro-glow" cx="32%" cy="56%" r="54%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.13" />
+      <stop offset="48%" stop-color="#ffffff" stop-opacity="0.035" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="micro-wave-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.06" />
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.015" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="violet-glow" cx="28%" cy="48%" r="52%">
+      <stop offset="0%" stop-color="#29adc2" stop-opacity="0.14" />
+      <stop offset="52%" stop-color="#29adc2" stop-opacity="0.035" />
+      <stop offset="100%" stop-color="#29adc2" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="hype-glow" cx="26%" cy="48%" r="52%">
+      <stop offset="0%" stop-color="#6D4AFF" stop-opacity="0.15" />
+      <stop offset="52%" stop-color="#6D4AFF" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#6D4AFF" stop-opacity="0" />
+    </radialGradient>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
 
@@ -56,6 +90,34 @@
       .cap-2 { opacity: 0; animation: cap-2 18s cubic-bezier(0.2, 0.75, 0.25, 1) infinite; }
       .cap-3 { opacity: 0; animation: cap-3 18s cubic-bezier(0.2, 0.75, 0.25, 1) infinite; }
       .cap-4 { opacity: 0; animation: cap-4 18s cubic-bezier(0.2, 0.75, 0.25, 1) infinite; }
+
+      /* Synchronized ambient backdrop layers */
+      .bg-1 { opacity: 1; animation: bg-1 18s ease-in-out infinite; }
+      .bg-2 { opacity: 0; animation: bg-2 18s ease-in-out infinite; }
+      .bg-3 { opacity: 0; animation: bg-3 18s ease-in-out infinite; }
+      .bg-4 { opacity: 0; animation: bg-4 18s ease-in-out infinite; }
+
+      /* Seamless Micro soundwave drifts */
+      .wave-a { animation: wave-shift-420 6.8s linear infinite; }
+      .wave-b { animation: wave-shift-280-rev 8.4s linear infinite; }
+      .wave-c { animation: wave-shift-210 5.6s linear infinite; }
+
+      /* Tanya floating isometric planes */
+      .tanya-plane-1 { animation: tanya-float 5.2s ease-in-out infinite alternate; }
+      .tanya-plane-2 { animation: tanya-float 6.4s ease-in-out 0.8s infinite alternate-reverse; }
+
+      /* Violet flowing ribbon strokes */
+      .violet-ribbon-1 { stroke-dasharray: 0.36 0.64; animation: ribbon-flow 7s linear infinite; }
+      .violet-ribbon-2 { stroke-dasharray: 0.28 0.72; animation: ribbon-flow 9s linear infinite reverse; }
+
+      /* Hype Pulso expanding ambient ripples */
+      .hype-ring {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: hype-bg-ripple 3.8s cubic-bezier(0.2, 0.75, 0.25, 1) infinite;
+      }
+      .hype-ring-2 { animation-delay: 1.25s; }
+      .hype-ring-3 { animation-delay: 2.5s; }
 
       /* Tanya 3-layer stack */
       .tanya-l1 { animation: tanya-stack 2.2s cubic-bezier(0.22, 1, 0.36, 1) 0.36s infinite both; }
@@ -223,27 +285,133 @@
         100% { transform: scale(2.15); opacity: 0; }
       }
 
+      @keyframes bg-1 {
+        0%, 21.5% { opacity: 1; }
+        25%, 96.5% { opacity: 0; }
+        100% { opacity: 1; }
+      }
+      @keyframes bg-2 {
+        0%, 21.5% { opacity: 0; }
+        25%, 46.5% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes bg-3 {
+        0%, 46.5% { opacity: 0; }
+        50%, 71.5% { opacity: 1; }
+        75%, 100% { opacity: 0; }
+      }
+      @keyframes bg-4 {
+        0%, 71.5% { opacity: 0; }
+        75%, 96.5% { opacity: 1; }
+        100% { opacity: 0; }
+      }
+      @keyframes wave-shift-420 {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(-420px); }
+      }
+      @keyframes wave-shift-280-rev {
+        0% { transform: translateX(-280px); }
+        100% { transform: translateX(0); }
+      }
+      @keyframes wave-shift-210 {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(-210px); }
+      }
+      @keyframes tanya-float {
+        from { transform: translateY(-6px); }
+        to { transform: translateY(6px); }
+      }
+      @keyframes ribbon-flow {
+        from { stroke-dashoffset: 1; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes hype-bg-ripple {
+        0% { transform: scale(0.45); opacity: 0.24; }
+        100% { transform: scale(2.4); opacity: 0; }
+      }
+
       @media (prefers-reduced-motion: reduce) {
         .hero-card, .hero-pill, .hero-title, .hero-muted, .hero-faint,
         .hero-divider, .hero-progress, .hero-sweep,
         .slot-1, .slot-2, .slot-3, .slot-4,
         .cap-1, .cap-2, .cap-3, .cap-4,
+        .bg-1, .bg-2, .bg-3, .bg-4,
+        .wave-a, .wave-b, .wave-c,
+        .tanya-plane-1, .tanya-plane-2,
+        .violet-ribbon-1, .violet-ribbon-2, .hype-ring,
         .tanya-l1, .tanya-l2, .tanya-l3, .micro-bar,
         .violet-spin, .violet-traco path, .hype-pulse {
           animation: none !important;
           transform: none !important;
         }
-        .slot-1, .cap-1 { opacity: 1 !important; }
-        .slot-2, .slot-3, .slot-4, .cap-2, .cap-3, .cap-4 { opacity: 0 !important; }
+        .slot-1, .cap-1, .bg-1 { opacity: 1 !important; }
+        .slot-2, .slot-3, .slot-4, .cap-2, .cap-3, .cap-4, .bg-2, .bg-3, .bg-4 { opacity: 0 !important; }
         .tanya-l1, .tanya-l2, .tanya-l3 { opacity: 1 !important; }
         .hero-progress { transform: scaleX(1) !important; opacity: 0.95 !important; fill: #3478f6 !important; }
-        .hero-sweep, .hype-pulse { opacity: 0 !important; }
+        .hero-sweep, .hype-pulse, .hype-ring { opacity: 0 !important; }
       }
     </style>
   </defs>
 
   <!-- Morphing card background -->
   <rect class="hero-card" x="0" y="0" width="840" height="228" rx="18" />
+
+  <!-- Synchronized ambient background effects behind name -->
+  <g clip-path="url(#card-clip)">
+    <g mask="url(#bg-edge-fade)">
+      <!-- Tanya: isometric floating planes + subtle blueprint grid -->
+      <g class="bg-1">
+        <rect x="0" y="0" width="840" height="228" fill="url(#tanya-glow)" />
+        <path d="M0 58 H840 M0 114 H840 M0 170 H840 M140 0 V228 M280 0 V228 M420 0 V228 M560 0 V228 M700 0 V228" stroke="#3478f6" stroke-opacity="0.06" stroke-width="1" fill="none" />
+        <g transform="translate(175, 112)">
+          <g class="tanya-plane-1">
+            <g transform="scale(1 0.52) rotate(45)">
+              <rect x="-86" y="-86" width="172" height="172" rx="16" fill="#3478f6" opacity="0.065" />
+            </g>
+          </g>
+        </g>
+        <g transform="translate(310, 96)">
+          <g class="tanya-plane-2">
+            <g transform="scale(1 0.52) rotate(45)">
+              <rect x="-110" y="-110" width="220" height="220" rx="16" fill="#3478f6" opacity="0.04" />
+            </g>
+          </g>
+        </g>
+      </g>
+
+      <!-- Micro: AmbientSoundwaves -->
+      <g class="bg-2">
+        <rect x="0" y="0" width="840" height="228" fill="url(#micro-glow)" />
+        <g class="wave-a">
+          <path d="M0 114 Q105 70 210 114 T420 114 T630 114 T840 114 T1050 114 T1260 114 T1470 114 T1680 114 L1680 228 L0 228 Z" fill="url(#micro-wave-fill)" />
+          <path d="M0 114 Q105 70 210 114 T420 114 T630 114 T840 114 T1050 114 T1260 114 T1470 114 T1680 114" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1.4" />
+        </g>
+        <g class="wave-b">
+          <path d="M0 124 Q70 92 140 124 T280 124 T420 124 T560 124 T700 124 T840 124 T980 124 T1120 124 T1260 124 T1400 124 T1540 124 T1680 124" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.1" />
+        </g>
+        <g class="wave-c">
+          <path d="M0 102 Q52.5 80 105 102 T210 102 T315 102 T420 102 T525 102 T630 102 T735 102 T840 102 T945 102 T1050 102 T1155 102 T1260 102 T1365 102 T1470 102 T1575 102 T1680 102" fill="none" stroke="#ffffff" stroke-opacity="0.09" stroke-width="0.9" />
+        </g>
+      </g>
+
+      <!-- Violet: subtle schedule grid + flowing ribbon strokes -->
+      <g class="bg-3">
+        <rect x="0" y="0" width="840" height="228" fill="url(#violet-glow)" />
+        <path d="M0 46 H840 M0 92 H840 M0 138 H840 M0 184 H840 M120 0 V228 M240 0 V228 M360 0 V228 M480 0 V228 M600 0 V228 M720 0 V228" stroke="#16181d" stroke-opacity="0.04" stroke-width="1" fill="none" />
+        <path pathLength="1" class="violet-ribbon-1" d="M-40 138 C140 58 290 174 470 96 C620 34 730 152 880 86" fill="none" stroke="#29adc2" stroke-opacity="0.22" stroke-width="1.5" stroke-linecap="round" />
+        <path pathLength="1" class="violet-ribbon-2" d="M-40 86 C150 166 320 42 500 124 C650 186 750 62 880 128" fill="none" stroke="#29adc2" stroke-opacity="0.14" stroke-width="1.1" stroke-linecap="round" />
+      </g>
+
+      <!-- Hype: Pulso expanding ripples behind name -->
+      <g class="bg-4">
+        <rect x="0" y="0" width="840" height="228" fill="url(#hype-glow)" />
+        <circle cx="195" cy="108" r="92" fill="none" stroke="#6D4AFF" stroke-opacity="0.08" stroke-width="1" />
+        <circle class="hype-ring" cx="195" cy="108" r="56" fill="none" stroke="#6D4AFF" stroke-width="1.4" />
+        <circle class="hype-ring hype-ring-2" cx="195" cy="108" r="56" fill="none" stroke="#6D4AFF" stroke-width="1.4" />
+        <circle class="hype-ring hype-ring-3" cx="195" cy="108" r="56" fill="none" stroke="#6D4AFF" stroke-width="1.4" />
+      </g>
+    </g>
+  </g>
 
   <!-- Synchronized phase progress bar + subtle transition sheen wipe -->
   <g clip-path="url(#card-clip)">
