@@ -29,7 +29,7 @@ Foco em construir software útil para o dia a dia: já coloquei no ar sistemas p
   </a>
 </div>
 
-Na extensão para navegador (MV3), o microfone segue ativo em segundo plano mesmo com o popup fechado. Hoje está no ar na web e em revisão na loja do Opera.
+Na extensão para navegador (MV3), o microfone segue ativo em segundo plano mesmo com o popup fechado. Em revisão na loja do Opera.
 
 [Abrir aplicação →](https://micro-v10y.onrender.com/) · *(repositório privado)*
 
@@ -58,14 +58,6 @@ Aplicações feitas para uso interno na rotina operacional e acadêmica, além d
   <img alt="Sistemas internos e projetos em andamento: Tanya, Violet e Hype" src="./assets/internal-systems.svg" width="840" />
 </div>
 
-<details>
-  <summary>Resumo em texto (mobile / leitura rápida)</summary>
-
-  - **Tanya** *(ativo · repo privado)*: gestão de TI com controle de ativos, salas, estoque, rotinas preventivas, painel regional e exportação de planilhas.
-  - **Violet** *(ativo · repo privado)*: mapão e gestão acadêmica com grade diária de aulas, conflitos, modo TV, planilhas e auditoria.
-  - **Hype** *(em dev · repo privado)*: eventos gamificados com check-in por QR, quizzes, missões, moderação de fotos, surpresas ao vivo, ranking e modo telão.
-</details>
-
 ## Jogos em GML (GameMaker)
 
 <div align="center">
@@ -88,20 +80,11 @@ Aplicações feitas para uso interno na rotina operacional e acadêmica, além d
   </picture>
 </div>
 
-<details>
-  <summary>Ver stack em texto</summary>
-
-  - **Web & Back-end:** JavaScript, Node.js, Express, HTML, CSS, Java, Spring Boot
-  - **Sistemas, Jogos & Scripts:** C, GML, GameMaker, .bat (Batch)
-  - **Dados, Git & Deploy:** Git, GitHub, Firebase Realtime, Railway, Render
-</details>
-
 ## Foco atual
 
-- Construir APIs REST, rotas e persistência do zero em **JavaScript**, **Node.js** e **Java**.
-- Aprofundar modelagem de dados e integração com bancos relacionais e em tempo real.
-- Continuar evoluindo projetos em **C**, jogos em **GML** (GameMaker) e scripts **`.bat`** no Windows.
-- Concluir a publicação da extensão do **Micro** no Opera e evoluir o **Hype**.
+- Construir APIs REST, rotas e persistência do zero em **Node.js** e **Java**.
+- Aprofundar modelagem de dados com bancos relacionais e em tempo real.
+- Finalizar a publicação da extensão do **Micro** no Opera e evoluir o **Hype**.
 
 ## Contato
 

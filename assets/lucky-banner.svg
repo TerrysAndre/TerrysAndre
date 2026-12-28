@@ -1,14 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="204" viewBox="0 0 840 204" role="img" aria-label="Lucky Sorteios — Sorteios online em 6 modos com 7 temas visuais">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="184" viewBox="0 0 840 184" role="img" aria-label="Lucky Sorteios — Sorteios online em 6 modos com 7 temas visuais">
   <defs>
     <clipPath id="lucky-clip">
-      <rect x="0" y="0" width="840" height="204" rx="18" />
+      <rect x="0" y="0" width="840" height="184" rx="18" />
     </clipPath>
+    <linearGradient id="sheen-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.30" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
       .serif { font-family: Georgia, 'Times New Roman', serif; }
-      .hairline {
-        animation: slide-bar 4.6s ease-in-out infinite;
-      }
       .clover-sway {
         transform-origin: 0px 0px;
         animation: clover-sway 3.4s ease-in-out infinite alternate;
@@ -23,11 +25,8 @@
         transform-origin: center;
         animation: sparkle-twinkle 2.2s ease-in-out 0.6s infinite alternate;
       }
+      .sheen-slash { opacity: 0; animation: card-sheen 7.5s ease-in-out 1.4s infinite; }
 
-      @keyframes slide-bar {
-        0% { transform: translateX(-220px); }
-        100% { transform: translateX(860px); }
-      }
       @keyframes clover-sway {
         from { transform: rotate(-3deg); }
         to { transform: rotate(3deg); }
@@ -36,35 +35,36 @@
         from { opacity: 0.45; transform: scale(0.8); }
         to { opacity: 1; transform: scale(1.12); }
       }
+      @keyframes card-sheen {
+        0%, 68% { transform: translateX(0); opacity: 0; }
+        76% { opacity: 1; }
+        90% { opacity: 1; }
+        100% { transform: translateX(1240px); opacity: 0; }
+      }
       @media (prefers-reduced-motion: reduce) {
-        .hairline, .clover-sway, .sparkle-1, .sparkle-2 {
+        .clover-sway, .sparkle-1, .sparkle-2, .sheen-slash {
           animation: none !important;
           transform: none !important;
         }
         .sparkle-1, .sparkle-2 { opacity: 1 !important; }
-        .hairline { opacity: 0 !important; }
+        .sheen-slash { opacity: 0 !important; }
       }
     </style>
   </defs>
 
   <!-- Classic cream & gold card (Lucky Sorteios real palette, borderless) -->
-  <rect x="0" y="0" width="840" height="204" rx="18" fill="#fdf7eb" />
-
-  <!-- Subtle top gold hairline sweep -->
-  <g clip-path="url(#lucky-clip)">
-    <rect class="hairline" x="0" y="0" width="220" height="2.5" rx="1.25" fill="#d9b06d" />
-  </g>
+  <rect x="0" y="0" width="840" height="184" rx="18" fill="#fdf7eb" />
 
   <!-- Twinkling golden sparkles -->
-  <g transform="translate(134, 58)">
+  <g transform="translate(134, 50)">
     <path class="sparkle-1" d="M 0,-9 L 2.2,-2.2 L 9,0 L 2.2,2.2 L 0,9 L -2.2,2.2 L -9,0 L -2.2,-2.2 Z" fill="#fcb813" />
   </g>
-  <g transform="translate(147, 72)">
+  <g transform="translate(147, 64)">
     <path class="sparkle-2" d="M 0,-6 L 1.5,-1.5 L 6,0 L 1.5,1.5 L 0,6 L -1.5,1.5 L -6,0 L -1.5,-1.5 Z" fill="#fcb813" />
   </g>
 
   <!-- Animated 4-leaf clover -->
-  <g transform="translate(94, 100)">
+  <g transform="translate(94, 92)">
     <g class="clover-sway">
       <!-- Golden curved stem -->
       <path d="M 0,18 C 1,30 -2,39 -7,45" fill="none" stroke="#f5a700" stroke-width="5.5" stroke-linecap="round" />
@@ -95,25 +95,20 @@
     </g>
   </g>
 
-  <!-- Top pills row -->
-  <rect x="190" y="32" width="60" height="24" rx="12" fill="#f0e4ce" />
-  <text x="220" y="48" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#24231f">No ar</text>
-
-  <rect x="258" y="32" width="128" height="24" rx="12" fill="#f0e4ce" />
-  <text x="322" y="48" text-anchor="middle" class="sans" font-size="11.5" font-weight="500" fill="#746e63">7 temas visuais</text>
-
-  <rect x="394" y="32" width="116" height="24" rx="12" fill="#f0e4ce" />
-  <text x="452" y="48" text-anchor="middle" class="sans" font-size="11.5" font-weight="500" fill="#746e63">Código aberto</text>
+  <!-- Subtle diagonal sheen -->
+  <g clip-path="url(#lucky-clip)">
+    <polygon class="sheen-slash" points="-220,0 -70,0 -140,184 -290,184" fill="url(#sheen-grad)" />
+  </g>
 
   <!-- Main copy -->
-  <text x="190" y="90" font-size="26" font-weight="700" letter-spacing="-0.4">
+  <text x="190" y="62" font-size="26" font-weight="700" letter-spacing="-0.4">
     <tspan class="sans" fill="#24231f">Lucky </tspan><tspan class="serif" font-style="italic" fill="#a0773b">Sorteios</tspan>
   </text>
-  <text x="190" y="116" class="sans" font-size="13.5" font-weight="400" fill="#575146">Sorteios em 6 modos: lista, intervalo, roleta ponderada, chaves, moeda e times.</text>
-  <text x="190" y="138" class="sans" font-size="12" font-weight="400" fill="#746e63">crypto.getRandomValues · Importação CSV/XLSX · Histórico local · Zero framework</text>
+  <text x="190" y="88" class="sans" font-size="13.5" font-weight="400" fill="#575146">Sorteios em 6 modos: lista, intervalo, roleta ponderada, chaves, moeda e times.</text>
+  <text x="190" y="110" class="sans" font-size="12" font-weight="400" fill="#746e63">7 temas visuais · crypto.getRandomValues · Importação CSV/XLSX · Histórico local</text>
 
   <!-- Action pill + stack caption -->
-  <rect x="190" y="154" width="238" height="30" rx="15" fill="#24231f" />
-  <text x="309" y="173" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#f8eddb">Acessar luckysorteios.com.br →</text>
-  <text x="812" y="173" text-anchor="end" class="sans" font-size="11.5" font-weight="500" fill="#746e63">JavaScript · HTML · CSS · Node.js · Express</text>
+  <rect x="190" y="130" width="238" height="30" rx="15" fill="#24231f" />
+  <text x="309" y="149" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#f8eddb">Acessar luckysorteios.com.br →</text>
+  <text x="812" y="149" text-anchor="end" class="sans" font-size="11.5" font-weight="500" fill="#746e63">JavaScript · HTML · CSS · Node.js · Express</text>
 </svg>

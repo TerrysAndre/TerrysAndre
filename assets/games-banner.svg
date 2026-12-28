@@ -9,6 +9,11 @@
     <clipPath id="footer-text-clip">
       <rect x="0" y="261" width="840" height="67" />
     </clipPath>
+    <linearGradient id="sheen-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.065" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
 
@@ -26,10 +31,9 @@
       .slide-3 { opacity: 0; animation: slide-3 18s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
       .slide-4 { opacity: 0; animation: slide-4 18s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
 
-      .art-sweep {
-        fill: #f59e0b;
+      .sheen-slash {
         opacity: 0;
-        animation: sweep-wipe 4.5s cubic-bezier(0.22, 1, 0.36, 1) infinite, accent-theme 18s ease-in-out infinite;
+        animation: sheen-wipe 4.5s cubic-bezier(0.22, 1, 0.36, 1) infinite;
       }
 
       .footer-bar {
@@ -41,12 +45,6 @@
       .foot-2 { opacity: 0; animation: foot-2 18s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
       .foot-3 { opacity: 0; animation: foot-3 18s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
       .foot-4 { opacity: 0; animation: foot-4 18s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-
-      .games-progress {
-        fill: #f59e0b;
-        transform-origin: 0px 0px;
-        animation: progress-fill 4.5s linear infinite, accent-theme 18s ease-in-out infinite;
-      }
 
       @keyframes art-bg-theme {
         0%, 21.5% { fill: #130e1f; }
@@ -82,11 +80,11 @@
         100% { opacity: 0; transform: translateX(-24px) scale(1.01); }
       }
 
-      @keyframes sweep-wipe {
-        0%, 84% { transform: translateX(0); opacity: 0; }
-        90% { opacity: 0.07; }
-        96% { opacity: 0.04; }
-        100% { transform: translateX(1020px); opacity: 0; }
+      @keyframes sheen-wipe {
+        0%, 82% { transform: translateX(0); opacity: 0; }
+        88% { opacity: 1; }
+        96% { opacity: 0.8; }
+        100% { transform: translateX(1240px); opacity: 0; }
       }
 
       @keyframes foot-1 {
@@ -118,33 +116,19 @@
         75%, 96.5% { fill: #2d2039; }
         100% { fill: #1c142d; }
       }
-      @keyframes progress-fill {
-        0% { transform: scaleX(0); opacity: 0.95; }
-        86% { transform: scaleX(1); opacity: 0.95; }
-        96% { transform: scaleX(1); opacity: 0; }
-        100% { transform: scaleX(0); opacity: 0; }
-      }
-      @keyframes accent-theme {
-        0%, 21.5% { fill: #f59e0b; }
-        25%, 46.5% { fill: #e53935; }
-        50%, 71.5% { fill: #4ca64c; }
-        75%, 96.5% { fill: #e879f9; }
-        100% { fill: #f59e0b; }
-      }
 
       @media (prefers-reduced-motion: reduce) {
-        .art-bg, .art-sweep,
+        .art-bg, .sheen-slash,
         .slide-1, .slide-2, .slide-3, .slide-4,
-        .footer-bar, .foot-1, .foot-2, .foot-3, .foot-4, .games-progress {
+        .footer-bar, .foot-1, .foot-2, .foot-3, .foot-4 {
           animation: none !important;
           transform: none !important;
         }
         .art-bg { fill: #130e1f !important; }
-        .art-sweep { opacity: 0 !important; }
+        .sheen-slash { opacity: 0 !important; }
         .slide-1, .foot-1 { opacity: 1 !important; }
         .slide-2, .slide-3, .slide-4, .foot-2, .foot-3, .foot-4 { opacity: 0 !important; }
         .footer-bar { fill: #1c142d !important; }
-        .games-progress { transform: scaleX(1) !important; opacity: 0.95 !important; fill: #f59e0b !important; }
       }
     </style>
   </defs>
@@ -178,8 +162,8 @@
         <image x="0" y="12" width="840" height="236" preserveAspectRatio="xMidYMid meet" style="image-rendering:pixelated" href="data:image/png;base64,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" />
       </g>
 
-      <!-- Subtle synchronized sheen wipe -->
-      <rect class="art-sweep" x="-180" y="0" width="180" height="260" fill="#f59e0b" />
+      <!-- Subtle synchronized diagonal sheen -->
+      <polygon class="sheen-slash" points="-220,0 -60,0 -150,260 -310,260" fill="url(#sheen-grad)" />
     </g>
 
     <!-- Attached flat footer bar -->
@@ -220,8 +204,5 @@
         <text x="816" y="308" text-anchor="end" class="sans" font-size="11" fill="#94a3b8">GML · Windows</text>
       </g>
     </g>
-
-    <!-- Synchronized top progress hairline -->
-    <rect class="games-progress" x="0" y="0" width="840" height="2.5" />
   </g>
 </svg>

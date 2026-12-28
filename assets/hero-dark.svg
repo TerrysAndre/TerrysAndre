@@ -30,16 +30,17 @@
 <stop offset="52%" stop-color="#6D4AFF" stop-opacity="0.045" />
 <stop offset="100%" stop-color="#6D4AFF" stop-opacity="0" />
 </radialGradient>
+<linearGradient id="sheen-grad" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+<stop offset="50%" stop-color="#ffffff" stop-opacity="0.075" />
+<stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+</linearGradient>
 <style>
 .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
 /* Synchronized 18s cycle (4.5s per project: Tanya -> Micro -> Violet -> Hype) */
 .hero-card {
 fill: #151921;
 animation: card-theme 18s ease-in-out infinite;
-}
-.hero-pill {
-fill: #202632;
-animation: surface-theme 18s ease-in-out infinite;
 }
 .hero-title {
 fill: #f2f4f7;
@@ -53,19 +54,9 @@ animation: muted-theme 18s ease-in-out infinite;
 fill: #7f8996;
 animation: faint-theme 18s ease-in-out infinite;
 }
-.hero-divider {
-stroke: rgba(255,255,255,0.10);
-animation: divider-theme 18s ease-in-out infinite;
-}
-.hero-progress {
-fill: #3478f6;
-transform-origin: 0px 0px;
-animation: progress-fill 4.5s linear infinite, accent-theme 18s ease-in-out infinite;
-}
-.hero-sweep {
-fill: #3478f6;
+.sheen-slash {
 opacity: 0;
-animation: sweep-wipe 4.5s ease-in-out infinite, accent-theme 18s ease-in-out infinite;
+animation: sheen-wipe 4.5s cubic-bezier(0.22, 1, 0.36, 1) infinite;
 }
 /* Logo slot entrance/exit motion */
 .slot-1 { opacity: 1; animation: slot-1 18s cubic-bezier(0.2, 0.75, 0.25, 1) infinite; }
@@ -149,13 +140,6 @@ animation: hype-pulse 2s cubic-bezier(0.2, 0.75, 0.25, 1) infinite;
 75%, 96.5% { fill: #F3F1FA; }
 100% { fill: #151921; }
 }
-@keyframes surface-theme {
-0%, 21.5% { fill: #202632; }
-25%, 46.5% { fill: #141418; }
-50%, 71.5% { fill: #e5e8ee; }
-75%, 96.5% { fill: #FFFFFF; }
-100% { fill: #202632; }
-}
 @keyframes text-theme {
 0%, 21.5% { fill: #f2f4f7; }
 25%, 46.5% { fill: #ffffff; }
@@ -177,30 +161,11 @@ animation: hype-pulse 2s cubic-bezier(0.2, 0.75, 0.25, 1) infinite;
 75%, 96.5% { fill: #6E698A; }
 100% { fill: #7f8996; }
 }
-@keyframes divider-theme {
-0%, 21.5% { stroke: rgba(255,255,255,0.10); }
-25%, 46.5% { stroke: rgba(255,255,255,0.14); }
-50%, 71.5% { stroke: rgba(20,24,40,0.10); }
-75%, 96.5% { stroke: #E6E3F2; }
-100% { stroke: rgba(255,255,255,0.10); }
-}
-@keyframes accent-theme {
-0%, 21.5% { fill: #3478f6; }
-25%, 46.5% { fill: #ffffff; }
-50%, 71.5% { fill: #29adc2; }
-75%, 96.5% { fill: #6D4AFF; }
-100% { fill: #3478f6; }
-}
-@keyframes progress-fill {
-0% { transform: scaleX(0); opacity: 0.95; }
-86% { transform: scaleX(1); opacity: 0.95; }
-96% { transform: scaleX(1); opacity: 0; }
-100% { transform: scaleX(0); opacity: 0; }
-}
-@keyframes sweep-wipe {
-0%, 84% { transform: translateX(0); opacity: 0; }
-92% { transform: translateX(540px); opacity: 0.08; }
-100% { transform: translateX(1080px); opacity: 0; }
+@keyframes sheen-wipe {
+0%, 82% { transform: translateX(0); opacity: 0; }
+88% { opacity: 1; }
+96% { opacity: 0.8; }
+100% { transform: translateX(1240px); opacity: 0; }
 }
 @keyframes slot-1 {
 0%, 21.5% { opacity: 1; transform: translateY(0) scale(1); }
@@ -341,8 +306,7 @@ from { transform: translateY(-6px); }
 to { transform: translateY(6px); }
 }
 @media (prefers-reduced-motion: reduce) {
-.hero-card, .hero-pill, .hero-title, .hero-muted, .hero-faint,
-.hero-divider, .hero-progress, .hero-sweep,
+.hero-card, .hero-title, .hero-muted, .hero-faint, .sheen-slash,
 .slot-1, .slot-2, .slot-3, .slot-4,
 .cap-1, .cap-2, .cap-3, .cap-4,
 .bg-1, .bg-2, .bg-3, .bg-4,
@@ -358,8 +322,7 @@ transform: none !important;
 .slot-1, .cap-1, .bg-1 { opacity: 1 !important; }
 .slot-2, .slot-3, .slot-4, .cap-2, .cap-3, .cap-4, .bg-2, .bg-3, .bg-4 { opacity: 0 !important; }
 .tanya-l1, .tanya-l2, .tanya-l3 { opacity: 1 !important; }
-.hero-progress { transform: scaleX(1) !important; opacity: 0.95 !important; fill: #3478f6 !important; }
-.hero-sweep, .hype-pulse, .tanya-packet, .hype-ring { opacity: 0 !important; }
+.sheen-slash, .hype-pulse, .tanya-packet, .hype-ring { opacity: 0 !important; }
 }
 </style>
 </defs>
@@ -472,23 +435,16 @@ transform: none !important;
 </g>
 </g>
 </g>
-<!-- Synchronized phase progress bar + subtle transition sheen wipe -->
+<!-- Subtle diagonal sheen transition -->
 <g clip-path="url(#card-clip)">
-<g transform="translate(0, 0)">
-<rect class="hero-progress" x="0" y="0" width="840" height="2.5" />
+<polygon class="sheen-slash" points="-220,0 -60,0 -140,228 -300,228" fill="url(#sheen-grad)" />
 </g>
-<rect class="hero-sweep" x="-180" y="0" width="180" height="228" />
-</g>
-<!-- Status pill -->
-<rect class="hero-pill" x="36" y="30" width="224" height="28" rx="14" />
-<text x="148" y="48" text-anchor="middle" class="sans hero-muted" font-size="12" font-weight="500">Disponível · Estágio ou Dev Jr</text>
+<!-- Availability eyebrow -->
+<text x="36" y="54" class="sans hero-faint" font-size="12" font-weight="500">Disponível · Estágio ou Dev Jr</text>
 <!-- Main identity -->
-<text x="36" y="106" class="sans hero-title" font-size="34" font-weight="700" letter-spacing="-0.6">André Araújo</text>
-<text x="36" y="136" class="sans hero-muted" font-size="16" font-weight="500">Ciência da Computação · Web, Sistemas &amp; Automação</text>
+<text x="36" y="108" class="sans hero-title" font-size="34" font-weight="700" letter-spacing="-0.6">André Araújo</text>
+<text x="36" y="138" class="sans hero-muted" font-size="16" font-weight="500">Ciência da Computação · Web, Sistemas &amp; Automação</text>
 <text x="36" y="166" class="sans hero-faint" font-size="13" font-weight="400">JavaScript · Node.js · Java · C · GML · Batch</text>
-<!-- Bottom hairline + caption -->
-<line class="hero-divider" x1="36" y1="188" x2="640" y2="188" stroke-width="1" />
-<text x="36" y="206" class="sans hero-faint" font-size="11.5" font-weight="500">Apps no ar, extensões, jogos 2D e sistemas internos</text>
 <!-- Centered logo stage -->
 <g transform="translate(742, 98)">
 <!-- Slot 1: Tanya (3-layer isometric stack) -->
