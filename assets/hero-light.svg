@@ -16,18 +16,18 @@
 <rect x="0" y="0" width="840" height="228" fill="url(#edge-mask-grad)" />
 </mask>
 <radialGradient id="micro-glow" cx="44%" cy="56%" r="54%">
-<stop offset="0%" stop-color="#ffffff" stop-opacity="0.13" />
-<stop offset="48%" stop-color="#ffffff" stop-opacity="0.035" />
+<stop offset="0%" stop-color="#ffffff" stop-opacity="0.17" />
+<stop offset="48%" stop-color="#ffffff" stop-opacity="0.045" />
 <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
 </radialGradient>
 <linearGradient id="micro-wave-fill" x1="0" y1="0" x2="0" y2="1">
-<stop offset="0%" stop-color="#ffffff" stop-opacity="0.06" />
-<stop offset="55%" stop-color="#ffffff" stop-opacity="0.015" />
+<stop offset="0%" stop-color="#ffffff" stop-opacity="0.09" />
+<stop offset="55%" stop-color="#ffffff" stop-opacity="0.025" />
 <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
 </linearGradient>
 <radialGradient id="hype-glow" cx="63%" cy="48%" r="44%">
-<stop offset="0%" stop-color="#6D4AFF" stop-opacity="0.11" />
-<stop offset="52%" stop-color="#6D4AFF" stop-opacity="0.03" />
+<stop offset="0%" stop-color="#6D4AFF" stop-opacity="0.16" />
+<stop offset="52%" stop-color="#6D4AFF" stop-opacity="0.045" />
 <stop offset="100%" stop-color="#6D4AFF" stop-opacity="0" />
 </radialGradient>
 <style>
@@ -292,13 +292,13 @@ to { stroke-dashoffset: -24; }
 }
 @keyframes tanya-packet {
 0% { stroke-dashoffset: 238; opacity: 0; }
-12% { opacity: 0.34; }
-82% { opacity: 0.34; }
+12% { opacity: 0.62; }
+82% { opacity: 0.62; }
 100% { stroke-dashoffset: 0; opacity: 0; }
 }
 @keyframes tanya-arc {
-0%, 100% { stroke-opacity: 0.08; }
-50% { stroke-opacity: 0.28; }
+0%, 100% { stroke-opacity: 0.14; }
+50% { stroke-opacity: 0.52; }
 }
 @keyframes tanya-scan {
 from { transform: translateY(-7px); }
@@ -333,7 +333,7 @@ from { stroke-dashoffset: 1; }
 to { stroke-dashoffset: 0; }
 }
 @keyframes hype-bg-ripple {
-0% { transform: scale(0.45); opacity: 0.18; }
+0% { transform: scale(0.45); opacity: 0.34; }
 100% { transform: scale(2.1); opacity: 0; }
 }
 @keyframes hype-drift {
@@ -370,36 +370,37 @@ transform: none !important;
 <g mask="url(#bg-edge-fade)">
 <!-- Violet: Academic Mapao schedule, open book, graduation cap and mini calendar -->
 <g class="bg-1">
-<path d="M414 16 V184 M470 16 V184 M526 16 V184 M582 16 V184 M638 16 V184" fill="none" stroke="#16181d" stroke-opacity="0.055" stroke-width="1" />
+<path d="M414 16 V184 M470 16 V184 M526 16 V184 M582 16 V184 M638 16 V184" fill="none" stroke="#29adc2" stroke-opacity="0.11" stroke-width="1" />
 <g class="v-agora">
-<line x1="470" y1="18" x2="470" y2="184" stroke="#29adc2" stroke-opacity="0.22" stroke-width="1.25" />
-<rect x="458" y="12" width="24" height="8" rx="4" fill="#29adc2" opacity="0.24" />
+<line x1="470" y1="18" x2="470" y2="184" stroke="#29adc2" stroke-opacity="0.42" stroke-width="1.25" />
+<rect x="458" y="12" width="24" height="8" rx="4" fill="#29adc2" opacity="0.48" />
 </g>
 <g class="v-track-1">
-<rect x="414" y="50" width="116" height="28" rx="6" fill="#d6ecf3" opacity="0.72" />
-<rect x="414" y="50" width="3" height="28" rx="1.5" fill="#29adc2" opacity="0.62" />
-<rect x="424" y="57" width="64" height="4" rx="2" fill="#16181d" opacity="0.11" />
-<rect x="424" y="65" width="42" height="3.5" rx="1.75" fill="#16181d" opacity="0.07" />
+<rect x="414" y="50" width="116" height="28" rx="6" fill="#d6ecf3" opacity="0.95" />
+<rect x="414" y="50" width="3" height="28" rx="1.5" fill="#29adc2" opacity="0.88" />
+<rect x="424" y="57" width="64" height="4" rx="2" fill="#29adc2" opacity="0.28" />
+<rect x="424" y="65" width="42" height="3.5" rx="1.75" fill="#7bc7c2" opacity="0.42" />
 </g>
 <g class="v-track-2">
-<rect x="436" y="96" width="166" height="34" rx="7" fill="#ffffff" opacity="0.86" />
-<rect x="436" y="96" width="3.5" height="34" rx="1.75" fill="#29adc2" opacity="0.72" />
-<rect x="446" y="103" width="22" height="20" rx="5" fill="#16181d" opacity="0.11" />
-<rect x="476" y="105" width="84" height="4.5" rx="2.25" fill="#16181d" opacity="0.12" />
-<rect x="476" y="114" width="54" height="3.5" rx="1.75" fill="#16181d" opacity="0.07" />
+<rect x="436" y="96" width="166" height="34" rx="7" fill="#ffffff" opacity="0.95" />
+<rect x="436" y="96" width="3.5" height="34" rx="1.75" fill="#2a9d63" opacity="0.82" />
+<rect x="446" y="103" width="22" height="20" rx="5" fill="#16181d" opacity="0.20" />
+<rect x="476" y="105" width="84" height="4.5" rx="2.25" fill="#29adc2" opacity="0.28" />
+<rect x="476" y="114" width="54" height="3.5" rx="1.75" fill="#7bc7c2" opacity="0.38" />
 </g>
+<rect x="548" y="14" width="66" height="58" rx="14" fill="#d6ecf3" opacity="0.58" />
 <g transform="translate(556, 20)">
 <g class="v-book-float">
 <g transform="scale(2.2)" fill="none" stroke-linecap="round" stroke-linejoin="round">
-<path d="M12 5v16" stroke="#29adc2" stroke-opacity="0.28" stroke-width="1.45" />
-<path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" stroke="#29adc2" stroke-opacity="0.28" stroke-width="1.45" />
-<path pathLength="1" class="v-book-trace" d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" stroke="#29adc2" stroke-opacity="0.52" stroke-width="1.55" />
+<path d="M12 5v16" stroke="#29adc2" stroke-opacity="0.46" stroke-width="1.45" />
+<path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" stroke="#29adc2" stroke-opacity="0.46" stroke-width="1.45" />
+<path pathLength="1" class="v-book-trace" d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" stroke="#1b8ea0" stroke-opacity="0.78" stroke-width="1.55" />
 </g>
 </g>
 </g>
 <g transform="translate(362, 22)">
 <g class="v-cap-float">
-<g transform="rotate(-6) scale(1.5)" fill="none" stroke="#16181d" stroke-opacity="0.11" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g transform="rotate(-6) scale(1.5)" fill="none" stroke="#29adc2" stroke-opacity="0.34" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
 <path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" />
 <path d="M22 10v6" />
 <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" />
@@ -407,60 +408,66 @@ transform: none !important;
 </g>
 </g>
 <g transform="translate(552, 140) scale(1.65)">
-<path d="M5 4h14a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z M8 2v3 M16 2v3 M3 9h18" fill="none" stroke="#16181d" stroke-opacity="0.16" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" />
-<rect x="6" y="12" width="3" height="2.6" rx="0.7" fill="#29adc2" opacity="0.38" />
-<rect x="10.5" y="12" width="3" height="2.6" rx="0.7" fill="#16181d" opacity="0.20" />
-<rect x="15" y="12" width="3" height="2.6" rx="0.7" fill="#29adc2" opacity="0.38" />
-<rect x="10.5" y="16" width="3" height="2.6" rx="0.7" fill="#29adc2" opacity="0.38" />
+<rect x="3.5" y="4.5" width="17" height="4.5" rx="1.2" fill="#c1e2da" opacity="0.70" />
+<path d="M5 4h14a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z M8 2v3 M16 2v3 M3 9h18" fill="none" stroke="#16181d" stroke-opacity="0.24" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="6" y="12" width="3" height="2.6" rx="0.7" fill="#29adc2" opacity="0.65" />
+<rect x="10.5" y="12" width="3" height="2.6" rx="0.7" fill="#16181d" opacity="0.30" />
+<rect x="15" y="12" width="3" height="2.6" rx="0.7" fill="#2a9d63" opacity="0.58" />
+<rect x="10.5" y="16" width="3" height="2.6" rx="0.7" fill="#7bc7c2" opacity="0.72" />
 </g>
 </g>
 <!-- Hype: Pulso ripples, QR check-in viewfinder, Top-3 podium and confetti tiles -->
 <g class="bg-2">
 <rect x="0" y="0" width="840" height="228" fill="url(#hype-glow)" />
-<circle cx="530" cy="108" r="76" fill="none" stroke="#6D4AFF" stroke-opacity="0.08" stroke-width="1" />
+<circle cx="530" cy="108" r="76" fill="none" stroke="#6D4AFF" stroke-opacity="0.16" stroke-width="1" />
 <circle class="hype-ring" cx="530" cy="108" r="46" fill="none" stroke="#6D4AFF" stroke-width="1.4" />
 <circle class="hype-ring hype-ring-2" cx="530" cy="108" r="46" fill="none" stroke="#6D4AFF" stroke-width="1.4" />
 <circle class="hype-ring hype-ring-3" cx="530" cy="108" r="46" fill="none" stroke="#6D4AFF" stroke-width="1.4" />
-<path d="M500 88 V80 A3 3 0 0 1 503 77 H511 M549 77 H557 A3 3 0 0 1 560 80 V88 M560 128 V136 A3 3 0 0 1 557 139 H549 M511 139 H503 A3 3 0 0 1 500 136 V128" fill="none" stroke="#6D4AFF" stroke-opacity="0.18" stroke-width="1.5" stroke-linecap="round" />
-<rect x="418" y="156" width="20" height="28" rx="4" fill="#6D4AFF" opacity="0.09" />
-<rect x="441" y="142" width="20" height="42" rx="4" fill="#6D4AFF" opacity="0.14" />
-<rect x="464" y="164" width="20" height="20" rx="4" fill="#6D4AFF" opacity="0.07" />
-<g transform="translate(462, 48) rotate(-22)"><g class="hype-conf-1"><rect x="-2.5" y="-4" width="5" height="8" rx="1.5" fill="#6D4AFF" opacity="0.18" /></g></g>
-<g transform="translate(492, 38) rotate(32)"><g class="hype-conf-2"><rect x="-2" y="-3.5" width="4" height="7" rx="1.5" fill="#9A4A06" opacity="0.14" /></g></g>
-<g transform="translate(590, 44) rotate(18)"><g class="hype-conf-1"><rect x="-2.5" y="-4" width="5" height="8" rx="1.5" fill="#6D4AFF" opacity="0.14" /></g></g>
-<g transform="translate(612, 84) rotate(-35)"><g class="hype-conf-2"><rect x="-2" y="-3.5" width="4" height="7" rx="1.5" fill="#6D4AFF" opacity="0.16" /></g></g>
-<g transform="translate(588, 154) rotate(26)"><g class="hype-conf-1"><rect x="-2.5" y="-4" width="5" height="8" rx="1.5" fill="#6D4AFF" opacity="0.12" /></g></g>
-<g transform="translate(446, 98) rotate(14)"><g class="hype-conf-2"><rect x="-2" y="-3.5" width="4" height="7" rx="1.5" fill="#6D4AFF" opacity="0.13" /></g></g>
+<path d="M500 88 V80 A3 3 0 0 1 503 77 H511 M549 77 H557 A3 3 0 0 1 560 80 V88 M560 128 V136 A3 3 0 0 1 557 139 H549 M511 139 H503 A3 3 0 0 1 500 136 V128" fill="none" stroke="#6D4AFF" stroke-opacity="0.36" stroke-width="1.5" stroke-linecap="round" />
+<rect x="418" y="156" width="20" height="28" rx="4" fill="#64748B" opacity="0.26" />
+<rect x="441" y="142" width="20" height="42" rx="4" fill="#6D4AFF" opacity="0.32" />
+<rect x="464" y="164" width="20" height="20" rx="4" fill="#D97706" opacity="0.26" />
+<g transform="translate(462, 48) rotate(-22)"><g class="hype-conf-1"><rect x="-2.5" y="-4" width="5" height="8" rx="1.5" fill="#6D4AFF" opacity="0.36" /></g></g>
+<g transform="translate(492, 38) rotate(32)"><g class="hype-conf-2"><rect x="-2" y="-3.5" width="4" height="7" rx="1.5" fill="#F59E0B" opacity="0.36" /></g></g>
+<g transform="translate(590, 44) rotate(18)"><g class="hype-conf-1"><rect x="-2.5" y="-4" width="5" height="8" rx="1.5" fill="#EC4899" opacity="0.32" /></g></g>
+<g transform="translate(612, 84) rotate(-35)"><g class="hype-conf-2"><rect x="-2" y="-3.5" width="4" height="7" rx="1.5" fill="#0EA5E9" opacity="0.32" /></g></g>
+<g transform="translate(588, 154) rotate(26)"><g class="hype-conf-1"><rect x="-2.5" y="-4" width="5" height="8" rx="1.5" fill="#10B981" opacity="0.30" /></g></g>
+<g transform="translate(446, 98) rotate(14)"><g class="hype-conf-2"><rect x="-2" y="-3.5" width="4" height="7" rx="1.5" fill="#8B5CF6" opacity="0.34" /></g></g>
 </g>
 <!-- Tanya: orthogonal IT topology, preventive ring, QR viewfinder and HealthChart sparkline -->
 <g class="bg-3">
-<path d="M494 39 H538 M494 49 H538 M502 42 V46 M508 42 V46 M514 42 V46" fill="none" stroke="#3478f6" stroke-opacity="0.24" stroke-width="1.5" stroke-linecap="round" />
-<path class="tanya-uplink" d="M392 24 H474 Q480 24 480 30 V38 Q480 44 486 44 H492 M540 44 H604 Q610 44 610 50 V66" fill="none" stroke="#3478f6" stroke-opacity="0.20" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M516 54 V100 M516 100 H430 Q424 100 424 106 V132 M516 100 V132 M516 100 H604 Q610 100 610 106 V132" fill="none" stroke="#9299a3" stroke-opacity="0.16" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-<path class="tanya-packet" d="M516 54 V100 H430 Q424 100 424 106 V132" fill="none" stroke="#3478f6" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M494 39 H538 M494 49 H538" fill="none" stroke="#5b94ff" stroke-opacity="0.42" stroke-width="1.5" stroke-linecap="round" />
+<path d="M502 42 V46 M508 42 V46 M514 42 V46" fill="none" stroke="#3478f6" stroke-opacity="0.58" stroke-width="1.5" stroke-linecap="round" />
+<path class="tanya-uplink" d="M392 24 H474 Q480 24 480 30 V38 Q480 44 486 44 H492 M540 44 H604 Q610 44 610 50 V66" fill="none" stroke="#3478f6" stroke-opacity="0.38" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M516 54 V100 M516 100 H430 Q424 100 424 106 V132 M516 100 V132 M516 100 H604 Q610 100 610 106 V132" fill="none" stroke="#5b94ff" stroke-opacity="0.24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M424 100 H384 Q378 100 378 106 V132" fill="none" stroke="#d8a33c" stroke-opacity="0.38" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M380 140 L374 150 H379 L376 160 L383 149 H378 Z" fill="none" stroke="#d8a33c" stroke-opacity="0.40" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+<path class="tanya-packet" d="M516 54 V100 H430 Q424 100 424 106 V132" fill="none" stroke="#5b94ff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
 <path class="tanya-arc-1" d="M603 82 A9 9 0 0 1 617 82" fill="none" stroke="#3478f6" stroke-width="1.5" stroke-linecap="round" />
 <path class="tanya-arc-2" d="M598 77 A15 15 0 0 1 622 77" fill="none" stroke="#3478f6" stroke-width="1.5" stroke-linecap="round" />
-<path d="M412 140 H436 A3 3 0 0 1 439 143 V157 A3 3 0 0 1 436 160 H412 A3 3 0 0 1 409 157 V143 A3 3 0 0 1 412 140 Z M424 160 V166 M416 166 H432" fill="none" stroke="#9299a3" stroke-opacity="0.20" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-<circle cx="516" cy="154" r="15" fill="none" stroke="#9299a3" stroke-opacity="0.12" stroke-width="1.75" />
-<circle cx="516" cy="154" r="15" fill="none" stroke="#3478f6" stroke-opacity="0.26" stroke-width="1.75" stroke-dasharray="64 95" stroke-dashoffset="16" stroke-linecap="round" />
-<path d="M510 154 L514.5 158.5 L522.5 149.5" fill="none" stroke="#2fa36b" stroke-opacity="0.30" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M596 146 V142 A2 2 0 0 1 598 140 H602 M618 140 H622 A2 2 0 0 1 624 142 V146 M624 162 V166 A2 2 0 0 1 622 168 H618 M602 168 H598 A2 2 0 0 1 596 166 V162" fill="none" stroke="#9299a3" stroke-opacity="0.20" stroke-width="1.5" stroke-linecap="round" />
-<line class="tanya-scan" x1="600" y1="154" x2="620" y2="154" stroke="#3478f6" stroke-opacity="0.24" stroke-width="1.4" stroke-linecap="round" />
-<line x1="36" y1="181" x2="352" y2="181" stroke="#9299a3" stroke-opacity="0.09" stroke-width="1.2" stroke-dasharray="3 4" />
-<path d="M36 179 L92 177 L146 180 L204 174 L260 176 L312 171 L352 173" fill="none" stroke="#3478f6" stroke-opacity="0.18" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="411" y="142" width="26" height="16" rx="2" fill="#3478f6" opacity="0.10" />
+<path d="M412 140 H436 A3 3 0 0 1 439 143 V157 A3 3 0 0 1 436 160 H412 A3 3 0 0 1 409 157 V143 A3 3 0 0 1 412 140 Z M424 160 V166 M416 166 H432" fill="none" stroke="#5b94ff" stroke-opacity="0.36" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="516" cy="154" r="15" fill="none" stroke="#2fa36b" stroke-opacity="0.16" stroke-width="1.75" />
+<circle cx="516" cy="154" r="15" fill="none" stroke="#2fa36b" stroke-opacity="0.54" stroke-width="1.75" stroke-dasharray="56 95" stroke-dashoffset="16" stroke-linecap="round" />
+<circle cx="516" cy="154" r="15" fill="none" stroke="#d8a33c" stroke-opacity="0.44" stroke-width="1.75" stroke-dasharray="16 95" stroke-dashoffset="-44" stroke-linecap="round" />
+<path d="M510 154 L514.5 158.5 L522.5 149.5" fill="none" stroke="#2fa36b" stroke-opacity="0.62" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M596 146 V142 A2 2 0 0 1 598 140 H602 M618 140 H622 A2 2 0 0 1 624 142 V146 M624 162 V166 A2 2 0 0 1 622 168 H618 M602 168 H598 A2 2 0 0 1 596 166 V162" fill="none" stroke="#5b94ff" stroke-opacity="0.34" stroke-width="1.5" stroke-linecap="round" />
+<line class="tanya-scan" x1="600" y1="154" x2="620" y2="154" stroke="#3478f6" stroke-opacity="0.56" stroke-width="1.4" stroke-linecap="round" />
+<line x1="36" y1="181" x2="352" y2="181" stroke="#d8a33c" stroke-opacity="0.22" stroke-width="1.2" stroke-dasharray="3 4" />
+<path d="M36 179 L92 177 L146 180 L204 174 L260 176 L312 171 L352 173" fill="none" stroke="#3478f6" stroke-opacity="0.38" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
 </g>
 <!-- Micro: AmbientSoundwaves -->
 <g class="bg-4">
 <rect x="0" y="0" width="840" height="228" fill="url(#micro-glow)" />
 <g class="wave-a">
 <path d="M0 114 Q105 70 210 114 T420 114 T630 114 T840 114 T1050 114 T1260 114 T1470 114 T1680 114 L1680 228 L0 228 Z" fill="url(#micro-wave-fill)" />
-<path d="M0 114 Q105 70 210 114 T420 114 T630 114 T840 114 T1050 114 T1260 114 T1470 114 T1680 114" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1.4" />
+<path d="M0 114 Q105 70 210 114 T420 114 T630 114 T840 114 T1050 114 T1260 114 T1470 114 T1680 114" fill="none" stroke="#ffffff" stroke-opacity="0.34" stroke-width="1.4" />
 </g>
 <g class="wave-b">
-<path d="M0 124 Q70 92 140 124 T280 124 T420 124 T560 124 T700 124 T840 124 T980 124 T1120 124 T1260 124 T1400 124 T1540 124 T1680 124" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.1" />
+<path d="M0 124 Q70 92 140 124 T280 124 T420 124 T560 124 T700 124 T840 124 T980 124 T1120 124 T1260 124 T1400 124 T1540 124 T1680 124" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1.1" />
 </g>
 <g class="wave-c">
-<path d="M0 102 Q52.5 80 105 102 T210 102 T315 102 T420 102 T525 102 T630 102 T735 102 T840 102 T945 102 T1050 102 T1155 102 T1260 102 T1365 102 T1470 102 T1575 102 T1680 102" fill="none" stroke="#ffffff" stroke-opacity="0.09" stroke-width="0.9" />
+<path d="M0 102 Q52.5 80 105 102 T210 102 T315 102 T420 102 T525 102 T630 102 T735 102 T840 102 T945 102 T1050 102 T1155 102 T1260 102 T1365 102 T1470 102 T1575 102 T1680 102" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="0.9" />
 </g>
 </g>
 </g>
