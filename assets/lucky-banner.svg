@@ -109,7 +109,7 @@
   <text x="190" y="90" font-size="26" font-weight="700" letter-spacing="-0.4">
     <tspan class="sans" fill="#24231f">Lucky </tspan><tspan class="serif" font-style="italic" fill="#a0773b">Sorteios</tspan>
   </text>
-  <text x="190" y="116" class="sans" font-size="13.5" font-weight="400" fill="#575146">Sorteios em 6 modos — lista, intervalo, roleta ponderada, chaves, moeda e times.</text>
+  <text x="190" y="116" class="sans" font-size="13.5" font-weight="400" fill="#575146">Sorteios em 6 modos: lista, intervalo, roleta ponderada, chaves, moeda e times.</text>
   <text x="190" y="138" class="sans" font-size="12" font-weight="400" fill="#746e63">crypto.getRandomValues · Importação CSV/XLSX · Histórico local · Zero framework</text>
 
   <!-- Action pill + stack caption -->

@@ -484,7 +484,7 @@ transform: none !important;
 <text x="148" y="48" text-anchor="middle" class="sans hero-muted" font-size="12" font-weight="500">Disponível · Estágio ou Dev Jr</text>
 <!-- Main identity -->
 <text x="36" y="106" class="sans hero-title" font-size="34" font-weight="700" letter-spacing="-0.6">André Araújo</text>
-<text x="36" y="136" class="sans hero-muted" font-size="16" font-weight="500">Dev em formação · Web, Sistemas &amp; Automação</text>
+<text x="36" y="136" class="sans hero-muted" font-size="16" font-weight="500">Ciência da Computação · Web, Sistemas &amp; Automação</text>
 <text x="36" y="166" class="sans hero-faint" font-size="13" font-weight="400">JavaScript · Node.js · Java · C · GML · Batch</text>
 <!-- Bottom hairline + caption -->
 <line class="hero-divider" x1="36" y1="188" x2="640" y2="188" stroke-width="1" />

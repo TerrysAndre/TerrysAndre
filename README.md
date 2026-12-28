@@ -15,9 +15,9 @@
 
 ## Sobre mim
 
-Estudante de **Ciência da Computação** na Estácio (Angra dos Reis, RJ), programo principalmente em **JavaScript**, **Node.js**, **Java**, **C**, **GML** e scripts **`.bat`**.
+Faço **Ciência da Computação** na Estácio e programo principalmente em **JavaScript**, **Node.js**, **Java**, **C**, **GML** e scripts **`.bat`**.
 
-Gosto de resolver problemas práticos com software: já coloquei no ar sistemas para gestão interna, áudio em rede local e rotina acadêmica — combinando código direto com ferramentas de IA para acelerar entregas, da definição do fluxo até o deploy.
+Foco em construir software útil para o dia a dia: já coloquei no ar sistemas para gestão interna, áudio em rede local e rotina acadêmica. Uso código direto junto com ferramentas de IA para ganhar velocidade nas entregas, assumindo o fluxo, a interface, os testes e o deploy.
 
 ## Projetos em destaque
 
@@ -29,7 +29,7 @@ Gosto de resolver problemas práticos com software: já coloquei no ar sistemas 
   </a>
 </div>
 
-Na versão de extensão (MV3), o microfone continua ativo em segundo plano mesmo com o popup fechado — hoje no ar na web e em revisão para a loja do Opera.
+Na extensão para navegador (MV3), o microfone segue ativo em segundo plano mesmo com o popup fechado. Hoje está no ar na web e em revisão na loja do Opera.
 
 [Abrir aplicação →](https://micro-v10y.onrender.com/) · *(repositório privado)*
 
@@ -41,18 +41,18 @@ Na versão de extensão (MV3), o microfone continua ativo em segundo plano mesmo
   </a>
 </div>
 
-Construído sem frameworks no front-end para manter carregamento instantâneo, histórico local no navegador e sorteios auditáveis no cliente.
+Feito sem frameworks no front-end para abrir rápido, salvar o histórico no próprio navegador e rodar toda a lógica de sorteio direto no cliente.
 
 [Abrir aplicação →](https://luckysorteios.com.br/) · [Ver código no GitHub →](https://github.com/TerrysAndre/LuckySorteios)
 
 ### QuickMeal
 
-App web de planejamento de refeições com sincronização em tempo real *(projeto acadêmico desenvolvido em Java/Spring Boot, banco Firebase Realtime e deploy no Railway)*.  
+Projeto da faculdade para planejamento de refeições com sincronização em tempo real.  
 `Java` · `Spring Boot` · `Firebase Realtime Database` · `Railway` · [Ver código no GitHub →](https://github.com/TerrysAndre/QuickMeal-Java)
 
-## Sistemas internos & em dev
+## Sistemas internos
 
-Aplicações feitas para demandas reais de operação, eventos e rotina acadêmica — dois sistemas já em uso diário e um em desenvolvimento.
+Aplicações feitas para uso interno na rotina operacional e acadêmica, além de um projeto autoral em desenvolvimento.
 
 <div align="center">
   <img alt="Sistemas internos e projetos em andamento: Tanya, Violet e Hype" src="./assets/internal-systems.svg" width="840" />
@@ -61,9 +61,9 @@ Aplicações feitas para demandas reais de operação, eventos e rotina acadêmi
 <details>
   <summary>Resumo em texto (mobile / leitura rápida)</summary>
 
-  - **Tanya** *(ativo · repo privado)* — Gestão de TI por unidade: controle de ativos, salas e estoque, preventivas por unidade, painel regional e exportação de planilhas.
-  - **Violet** *(ativo · repo privado)* — Mapão e gestão acadêmica: grade diária de aulas, conflitos, modo TV, importação/exportação de planilhas e auditoria.
-  - **Hype** *(em dev · repo privado)* — Eventos gamificados: check-in por QR, quizzes, missões, moderação de fotos, surpresas ao vivo, ranking e modo telão.
+  - **Tanya** *(ativo · repo privado)*: gestão de TI com controle de ativos, salas, estoque, rotinas preventivas, painel regional e exportação de planilhas.
+  - **Violet** *(ativo · repo privado)*: mapão e gestão acadêmica com grade diária de aulas, conflitos, modo TV, planilhas e auditoria.
+  - **Hype** *(em dev · repo privado)*: eventos gamificados com check-in por QR, quizzes, missões, moderação de fotos, surpresas ao vivo, ranking e modo telão.
 </details>
 
 ## Jogos em GML (GameMaker)
@@ -98,10 +98,10 @@ Aplicações feitas para demandas reais de operação, eventos e rotina acadêmi
 
 ## Foco atual
 
-- Praticar **JavaScript, Node.js e Java** construindo APIs REST, rotas e persistência do zero.
-- Modelar dados e integrar bancos relacionais e em tempo real a aplicações back-end.
-- Seguir desenvolvendo projetos em **C**, jogos em **GML** (GameMaker) e scripts **`.bat`** no Windows.
-- Publicar a extensão do **Micro** na loja do Opera e avançar nas entregas do **Hype**.
+- Construir APIs REST, rotas e persistência do zero em **JavaScript**, **Node.js** e **Java**.
+- Aprofundar modelagem de dados e integração com bancos relacionais e em tempo real.
+- Continuar evoluindo projetos em **C**, jogos em **GML** (GameMaker) e scripts **`.bat`** no Windows.
+- Concluir a publicação da extensão do **Micro** no Opera e evoluir o **Hype**.
 
 ## Contato
 
