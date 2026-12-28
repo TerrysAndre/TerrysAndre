@@ -1,118 +1,109 @@
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f6e56,100:1d9e75&height=180&section=header&text=André%20Araújo&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20in%20the%20making&descAlignY=58&descColor=9fe1cb" />
-
-</div>
-
-<div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=1D9E75&center=true&vCenter=true&width=500&lines=Construindo+APIs+REST+robustas;Desenvolvendo+sistemas+web+modernos;Apaixonado+por+Java+%26+Node.js;Buscando+minha+primeira+oportunidade+%F0%9F%9A%80)](https://git.io/typing-svg)
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img alt="André Araújo — Portfólio com temas Tanya, Micro, Violet e Hype" src="./assets/hero-dark.svg" width="840" />
+  </picture>
 </div>
 
 ---
 
-## 👨‍💻 Sobre mim
+## Sobre mim
 
-```javascript
-const andre = {
-  role:     "Full Stack Developer (em formação)",
-  stack:    ["JavaScript", "Node.js", "Express", "Java", "Spring Boot"],
-  database: ["MySQL", "Firebase"],
-  tools:    ["Git", "GitHub", "VS Code", "IntelliJ IDEA"],
-  goal:     "Vaga como Dev Full Stack Jr ou Estágio em TI",
-  email:    "terrysandref@gmail.com"
-};
-```
+Estudo desenvolvimento de software e programo principalmente em **JavaScript**, **Node.js**, **Java**, **C**, **GML** e scripts **`.bat`**.
 
-Sou estudante de desenvolvimento de software focado em construir aplicações **Full Stack** do zero — da interface ao banco de dados. Tenho experiência prática com **APIs REST**, integração com banco de dados e deploy de aplicações em produção.
+Gosto de resolver problemas práticos com software: já coloquei no ar ferramentas para gestão interna, áudio em rede local e rotina acadêmica — combinando código direto com ferramentas de IA para acelerar entregas, enquanto conduzo o fluxo, a interface, os testes em uso real e o deploy.
 
 ---
 
-## 🛠️ Tecnologias
+## Projetos em destaque
+
+### Micro
 
 <div align="center">
+  <a href="https://micro-v10y.onrender.com/">
+    <img alt="Micro — Microfone LAN via WebRTC e Extensão para Opera" src="./assets/micro-banner.svg" width="840" />
+  </a>
+</div>
 
-### Frontend
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+Áudio do celular para o PC pela rede local sem instalar app no telefone — mantém o microfone ativo em segundo plano com o painel fechado, rodando na web e em revisão para a loja do Opera.
 
-### Backend
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+[Abrir aplicação →](https://micro-v10y.onrender.com/) · [Ver código no GitHub →](https://github.com/TerrysAndre/Micro)
 
-### Banco de Dados & Ferramentas
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+### Lucky Sorteios
 
+<div align="center">
+  <a href="https://luckysorteios.com.br/">
+    <img alt="Lucky Sorteios — Sorteios online em 6 modos com 7 temas visuais" src="./assets/lucky-banner.svg" width="840" />
+  </a>
+</div>
+
+Sorteador web em JavaScript puro e Express com 6 modos, 7 temas selecionáveis, importação de planilhas CSV/XLSX e aleatoriedade criptográfica (`crypto.getRandomValues`).
+
+[Abrir aplicação →](https://luckysorteios.com.br/) · [Ver código no GitHub →](https://github.com/TerrysAndre/LuckySorteios)
+
+### QuickMeal
+
+**QuickMeal** — App web de planejamento de refeições com sincronização em tempo real *(projeto acadêmico)*.  
+`Java` · `Spring Boot` · `Firebase Realtime Database` · `Railway` · [Abrir aplicação →](https://quickmeal-java-production.up.railway.app)
+
+---
+
+## Sistemas internos & projetos em andamento
+
+Aplicações criadas para demandas reais do dia a dia, onde conduzo a definição do fluxo, interface, testes em uso real e publicação.
+
+<div align="center">
+  <img alt="Sistemas internos e projetos em andamento: Tanya, Violet e Hype" src="./assets/ai-projects.svg" width="840" />
 </div>
 
 ---
 
-## 🚀 Projetos em Produção
+## Jogos em GML (GameMaker)
 
 <div align="center">
+  <a href="https://terrysandre.itch.io">
+    <img alt="Jogos em GML (GameMaker): Master Of Cards, BHOG, Little War e Cat Jump" src="./assets/games-banner.svg" width="840" />
+  </a>
+</div>
 
-| Projeto | Descrição | Stack | Link |
-|--------|-----------|-------|------|
-| 🗳️ **Votes** | Sistema de votação online com contagem em tempo real | Node.js · Express · MySQL | [▶ Acessar](https://lucas-votes2026.onrender.com) |
-| 🍽️ **QuickMeal** | App de planejamento de refeições | Java · Spring Boot | [▶ Acessar](https://quickmeal-java-production.up.railway.app) |
+**Links diretos:** [Master Of Cards (NoNeJam 6) →](https://ganjagames.itch.io/master-of-cards) · [BHOG (itch.io)](https://terrysandre.itch.io/bhog) / [GX.games →](https://gx.games/games/tuufdu/bhog/tracks/a9076a42-d05d-4a4a-95ac-07fde9e1f9a6) · [Little War →](https://terrysandre.itch.io/little-war-globin-cheat) · [Cat Jump →](https://terrysandre.itch.io/cat)
 
+---
+
+## Stack & ferramentas
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
+    <img alt="Stack e ferramentas" src="./assets/stack-dark.svg" width="840" />
+  </picture>
 </div>
 
 ---
 
-## 📈 GitHub Stats
+## Foco atual
 
-<div align="center">
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=terrysandre&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=1d9e75&icon_color=1d9e75&text_color=c9d1d9" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=terrysandre&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=1d9e75&text_color=c9d1d9" />
-
-</div>
+- Praticar **JavaScript, Node.js e Java** construindo APIs REST, rotas e persistência do zero.
+- Modelagem de dados e integração com bancos relacionais e em tempo real.
+- Manter projetos práticos em **C**, **GML** (GameMaker) e scripts **`.bat`** para rotinas Windows.
+- Publicar a extensão do **Micro** na loja do Opera e avançar nas entregas do **Hype**.
 
 ---
 
-## 📚 Atualmente estudando
+## Contato
 
-- 🔷 **Node.js & Express** — APIs REST com autenticação JWT
-- ☕ **Spring Boot** — injeção de dependência, JPA, Hibernate
-- 🗄️ **SQL avançado** — queries, joins, modelagem relacional
-- 🏗️ **Arquitetura de Software** — MVC, SOLID, Clean Code
-- 📦 **Boas práticas** — versionamento, testes, documentação
-
----
-
-## 🎯 Oportunidades
-
-Estou aberto a:
-
-✅ Estágio em Desenvolvimento de Software  
-✅ Desenvolvedor Back-end Júnior  
-✅ Desenvolvedor Full Stack Júnior  
-
----
-
-## 📫 Contato
-
-<div align="center">
-
-[![Email](https://img.shields.io/badge/terrysandref@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:terrysandref@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-terrysdev-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/terrysdev/)
-
-</div>
+[![Email](https://img.shields.io/badge/Email-terrysandref%40gmail.com-1d222a?style=flat-square&labelColor=12151a&logo=gmail&logoColor=f2f4f7)](mailto:terrysandref@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-linkedin.com%2Fin%2Fterrysdev-1d222a?style=flat-square&labelColor=12151a&logo=linkedin&logoColor=3478f6)](https://www.linkedin.com/in/terrysdev/)
+[![itch.io](https://img.shields.io/badge/itch.io-terrysandre.itch.io-1d222a?style=flat-square&labelColor=12151a&logo=itch.io&logoColor=fa5c5c)](https://terrysandre.itch.io)
 
 ---
 
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1d9e75,100:0f6e56&height=100&section=footer" />
-
-*Obrigado pela visita! Se curtiu algum projeto, deixa uma ⭐*
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+    <img alt="André Araújo — Tanya, Violet, Micro e Hype" src="./assets/footer-dark.svg" width="840" />
+  </picture>
 </div>

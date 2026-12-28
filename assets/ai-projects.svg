@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="176" viewBox="0 0 840 176" role="img" aria-label="Sistemas internos e projetos em andamento: Tanya, Violet e Hype">
+  <defs>
+    <clipPath id="clip-tanya">
+      <rect x="0" y="2" width="268" height="172" rx="16" />
+    </clipPath>
+    <clipPath id="clip-violet">
+      <rect x="286" y="2" width="268" height="172" rx="16" />
+    </clipPath>
+    <clipPath id="clip-hype">
+      <rect x="572" y="2" width="268" height="172" rx="16" />
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+      .card-1 { animation: content-in 520ms cubic-bezier(0.2, 0.75, 0.25, 1) 60ms both; }
+      .card-2 { animation: content-in 520ms cubic-bezier(0.2, 0.75, 0.25, 1) 140ms both; }
+      .card-3 { animation: content-in 520ms cubic-bezier(0.2, 0.75, 0.25, 1) 220ms both; }
+      .tanya-l1 { animation: tanya-stack 2.2s cubic-bezier(0.22, 1, 0.36, 1) 0.36s infinite both; }
+      .tanya-l2 { animation: tanya-stack 2.2s cubic-bezier(0.22, 1, 0.36, 1) 0.18s infinite both; }
+      .tanya-l3 { animation: tanya-stack 2.2s cubic-bezier(0.22, 1, 0.36, 1) 0s infinite both; }
+      .violet-spin {
+        transform-origin: 0px 0px;
+        animation: violet-gira 2.4s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+      }
+      .violet-traco path {
+        stroke-dasharray: 1 1;
+        stroke-dashoffset: 1;
+        animation: violet-traco 2.4s cubic-bezier(0.65, 0, 0.35, 1) infinite both;
+      }
+      .violet-traco path:nth-child(2) { animation-delay: 0.12s; }
+      .violet-traco path:nth-child(3) { animation-delay: 0.24s; }
+      .violet-traco path:nth-child(4) { animation-delay: 0.36s; }
+      .hype-pulse {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: hype-pulse 2s cubic-bezier(0.2, 0.75, 0.25, 1) infinite;
+      }
+
+      @keyframes content-in {
+        from { opacity: 0; transform: translateY(8px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes tanya-stack {
+        0% { opacity: 0; transform: translateY(-3.5px); }
+        22%, 62% { opacity: 1; transform: translateY(0); }
+        84%, 100% { opacity: 0; transform: translateY(1.8px); }
+      }
+      @keyframes violet-gira {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(90deg); }
+      }
+      @keyframes violet-traco {
+        0% { stroke-dashoffset: 1; }
+        35%, 55% { stroke-dashoffset: 0; }
+        85%, 100% { stroke-dashoffset: -1; }
+      }
+      @keyframes hype-pulse {
+        0% { transform: scale(1); opacity: 0.78; }
+        100% { transform: scale(2.15); opacity: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .card-1, .card-2, .card-3,
+        .tanya-l1, .tanya-l2, .tanya-l3,
+        .violet-spin, .violet-traco path, .hype-pulse {
+          animation: none !important;
+          opacity: 1 !important;
+          transform: none !important;
+        }
+        .violet-traco path { stroke-dasharray: none !important; stroke-dashoffset: 0 !important; }
+        .hype-pulse { opacity: 0 !important; }
+      }
+    </style>
+  </defs>
+
+  <!-- Col 1: Tanya (standalone borderless dark card) -->
+  <g class="card-1">
+    <rect x="0" y="2" width="268" height="172" rx="16" fill="#151921" />
+    <g clip-path="url(#clip-tanya)">
+      <rect x="0" y="2" width="268" height="2.5" fill="#3478f6" />
+    </g>
+    <g transform="translate(36, 32)">
+      <g class="tanya-l1">
+        <g transform="scale(0.42 0.36) rotate(45)">
+          <rect x="-18" y="-18" width="36" height="36" rx="9" fill="#8b9099" />
+        </g>
+      </g>
+    </g>
+    <g transform="translate(36, 36)">
+      <g class="tanya-l2">
+        <g transform="scale(0.42 0.36) rotate(45)">
+          <rect x="-18" y="-18" width="36" height="36" rx="9" fill="#c9ccd1" />
+        </g>
+      </g>
+    </g>
+    <g transform="translate(36, 40)">
+      <g class="tanya-l3">
+        <g transform="scale(0.42 0.36) rotate(45)">
+          <rect x="-18" y="-18" width="36" height="36" rx="9" fill="#f2f4f7" />
+        </g>
+      </g>
+    </g>
+
+    <text x="64" y="33" class="sans" font-size="16" font-weight="700" fill="#f2f4f7">Tanya</text>
+    <text x="250" y="33" text-anchor="end" class="sans" font-size="11" font-weight="600" fill="#2fa36b">Ativo</text>
+    <text x="64" y="49" class="sans" font-size="11.5" font-weight="400" fill="#9299a3">Gestão de TI por unidade</text>
+
+    <text x="18" y="76" class="sans" font-size="12" fill="#9299a3">Controle de ativos, salas,</text>
+    <text x="18" y="92" class="sans" font-size="12" fill="#9299a3">preventivas regionais, eventos</text>
+    <text x="18" y="108" class="sans" font-size="12" fill="#9299a3">e exportação de planilhas.</text>
+
+    <line x1="18" y1="124" x2="250" y2="124" stroke="rgba(255,255,255,0.10)" stroke-width="1" />
+    <text x="18" y="142" class="sans" font-size="10.5" fill="#7f8996">Escopo: regras, interface e operação</text>
+    <text x="18" y="160" class="sans" font-size="10.5" font-weight="500" fill="#5b94ff">Em uso diário · Repo privado</text>
+  </g>
+
+  <!-- Col 2: Violet (standalone borderless light card) -->
+  <g class="card-2">
+    <rect x="286" y="2" width="268" height="172" rx="16" fill="#f4f5f7" />
+    <g clip-path="url(#clip-violet)">
+      <rect x="286" y="2" width="268" height="2.5" fill="#29adc2" />
+    </g>
+    <g transform="translate(322, 36) scale(0.56)">
+      <g class="violet-spin">
+        <g transform="translate(-20, -20)">
+          <g opacity="0.22" transform="translate(20 20) scale(0.78) rotate(45) translate(-20 -20)" fill="none" stroke="#16181d" stroke-width="4.9" stroke-linecap="butt">
+            <path pathLength="1" d="M15.5,20 V9.5 A6,6 0 1 0 9.5,15.5 H11" />
+            <path pathLength="1" d="M15.5,20 V9.5 A6,6 0 1 0 9.5,15.5 H11" transform="rotate(90 20 20)" />
+            <path pathLength="1" d="M15.5,20 V9.5 A6,6 0 1 0 9.5,15.5 H11" transform="rotate(180 20 20)" />
+            <path pathLength="1" d="M15.5,20 V9.5 A6,6 0 1 0 9.5,15.5 H11" transform="rotate(270 20 20)" />
+          </g>
+          <g class="violet-traco" transform="translate(20 20) scale(0.78) rotate(45) translate(-20 -20)" fill="none" stroke="#16181d" stroke-width="4.9" stroke-linecap="butt">
+            <path pathLength="1" d="M15.5,20 V9.5 A6,6 0 1 0 9.5,15.5 H11" />
+            <path pathLength="1" d="M15.5,20 V9.5 A6,6 0 1 0 9.5,15.5 H11" transform="rotate(90 20 20)" />
+            <path pathLength="1" d="M15.5,20 V9.5 A6,6 0 1 0 9.5,15.5 H11" transform="rotate(180 20 20)" />
+            <path pathLength="1" d="M15.5,20 V9.5 A6,6 0 1 0 9.5,15.5 H11" transform="rotate(270 20 20)" />
+          </g>
+        </g>
+      </g>
+    </g>
+
+    <text x="350" y="33" class="sans" font-size="16" font-weight="700" fill="#16181d">Violet</text>
+    <text x="536" y="33" text-anchor="end" class="sans" font-size="11" font-weight="600" fill="#2a9d63">Ativo</text>
+    <text x="350" y="49" class="sans" font-size="11.5" font-weight="400" fill="#545a66">Mapão e gestão acadêmica</text>
+
+    <text x="304" y="76" class="sans" font-size="12" fill="#545a66">Grade diária de aulas, conflitos,</text>
+    <text x="304" y="92" class="sans" font-size="12" fill="#545a66">modo TV, importação/exportação</text>
+    <text x="304" y="108" class="sans" font-size="12" fill="#545a66">de planilhas e auditoria.</text>
+
+    <line x1="304" y1="124" x2="536" y2="124" stroke="rgba(20,24,40,0.10)" stroke-width="1" />
+    <text x="304" y="142" class="sans" font-size="10.5" fill="#666c78">Escopo: fluxo de salas, UI e deploy</text>
+    <text x="304" y="160" class="sans" font-size="10.5" font-weight="500" fill="#1c8596">Em uso diário · Repo privado</text>
+  </g>
+
+  <!-- Col 3: Hype (standalone borderless Pulso lavender card) -->
+  <g class="card-3">
+    <rect x="572" y="2" width="268" height="172" rx="16" fill="#F3F1FA" />
+    <g clip-path="url(#clip-hype)">
+      <rect x="572" y="2" width="268" height="2.5" fill="#6D4AFF" />
+    </g>
+    <circle class="hype-pulse" cx="608" cy="36" r="5" fill="none" stroke="#6D4AFF" stroke-width="1.6" />
+    <circle cx="608" cy="36" r="8" fill="none" stroke="#16132B" stroke-width="1.1" opacity="0.18" />
+    <g transform="translate(608, 36) rotate(45)">
+      <rect x="-4" y="-4" width="8" height="8" rx="2" fill="#6D4AFF" />
+    </g>
+    <circle cx="608" cy="36" r="1.6" fill="#FFFFFF" />
+
+    <text x="636" y="33" class="sans" font-size="16" font-weight="700" fill="#16132B">Hype</text>
+    <text x="822" y="33" text-anchor="end" class="sans" font-size="11" font-weight="600" fill="#c78a1a">Em dev</text>
+    <text x="636" y="49" class="sans" font-size="11.5" font-weight="400" fill="#5A5675">Eventos gamificados</text>
+
+    <text x="590" y="76" class="sans" font-size="12" fill="#5A5675">Check-in por QR, quizzes, missões,</text>
+    <text x="590" y="92" class="sans" font-size="12" fill="#5A5675">moderação de fotos, surpresas ao</text>
+    <text x="590" y="108" class="sans" font-size="12" fill="#5A5675">vivo, ranking e modo telão.</text>
+
+    <line x1="590" y1="124" x2="822" y2="124" stroke="#E6E3F2" stroke-width="1" />
+    <text x="590" y="142" class="sans" font-size="10.5" fill="#6E698A">Escopo: mecânicas, telas e testes</text>
+    <text x="590" y="160" class="sans" font-size="10.5" font-weight="500" fill="#6D4AFF">Projeto autoral · Em desenvolvimento</text>
+  </g>
+</svg>
