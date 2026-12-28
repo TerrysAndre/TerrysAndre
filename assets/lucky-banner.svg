@@ -42,6 +42,7 @@
           transform: none !important;
         }
         .sparkle-1, .sparkle-2 { opacity: 1 !important; }
+        .hairline { opacity: 0 !important; }
       }
     </style>
   </defs>
@@ -108,11 +109,11 @@
   <text x="190" y="90" font-size="26" font-weight="700" letter-spacing="-0.4">
     <tspan class="sans" fill="#24231f">Lucky </tspan><tspan class="serif" font-style="italic" fill="#a0773b">Sorteios</tspan>
   </text>
-  <text x="190" y="116" class="sans" font-size="13.5" font-weight="400" fill="#575146">Sorteios online em 6 modos — lista, intervalo, roleta ponderada, chaves, moeda e times.</text>
-  <text x="190" y="138" class="sans" font-size="12" font-weight="400" fill="#746e63">Aleatoriedade crypto.getRandomValues · Importação CSV/XLSX · Histórico local · Zero framework</text>
+  <text x="190" y="116" class="sans" font-size="13.5" font-weight="400" fill="#575146">Sorteios em 6 modos — lista, intervalo, roleta ponderada, chaves, moeda e times.</text>
+  <text x="190" y="138" class="sans" font-size="12" font-weight="400" fill="#746e63">crypto.getRandomValues · Importação CSV/XLSX · Histórico local · Zero framework</text>
 
   <!-- Action pill + stack caption -->
-  <rect x="190" y="154" width="218" height="30" rx="15" fill="#24231f" />
-  <text x="299" y="173" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#f8eddb">Acessar luckysorteios.com.br →</text>
+  <rect x="190" y="154" width="238" height="30" rx="15" fill="#24231f" />
+  <text x="309" y="173" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#f8eddb">Acessar luckysorteios.com.br →</text>
   <text x="812" y="173" text-anchor="end" class="sans" font-size="11.5" font-weight="500" fill="#746e63">JavaScript · HTML · CSS · Node.js · Express</text>
 </svg>

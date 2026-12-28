@@ -254,8 +254,8 @@
   </g>
 
   <!-- Status pill -->
-  <rect class="hero-pill" x="36" y="30" width="210" height="28" rx="14" />
-  <text x="141" y="48" text-anchor="middle" class="sans hero-muted" font-size="12" font-weight="500">Disponível · Estágio ou Dev Jr</text>
+  <rect class="hero-pill" x="36" y="30" width="224" height="28" rx="14" />
+  <text x="148" y="48" text-anchor="middle" class="sans hero-muted" font-size="12" font-weight="500">Disponível · Estágio ou Dev Jr</text>
 
   <!-- Main identity -->
   <text x="36" y="106" class="sans hero-title" font-size="34" font-weight="700" letter-spacing="-0.6">André Araújo</text>
@@ -264,7 +264,7 @@
 
   <!-- Bottom hairline + caption -->
   <line class="hero-divider" x1="36" y1="188" x2="640" y2="188" stroke-width="1" />
-  <text x="36" y="206" class="sans hero-faint" font-size="11.5" font-weight="500">Sistemas em uso real, extensões e automação</text>
+  <text x="36" y="206" class="sans hero-faint" font-size="11.5" font-weight="500">Apps no ar, extensões, jogos 2D e sistemas internos</text>
 
   <!-- Centered logo stage -->
   <g transform="translate(742, 98)">

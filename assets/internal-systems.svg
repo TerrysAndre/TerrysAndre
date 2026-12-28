@@ -103,9 +103,9 @@
     <text x="250" y="33" text-anchor="end" class="sans" font-size="11" font-weight="600" fill="#2fa36b">Ativo</text>
     <text x="64" y="49" class="sans" font-size="11.5" font-weight="400" fill="#9299a3">Gestão de TI por unidade</text>
 
-    <text x="18" y="76" class="sans" font-size="12" fill="#9299a3">Controle de ativos, salas,</text>
-    <text x="18" y="92" class="sans" font-size="12" fill="#9299a3">preventivas regionais, eventos</text>
-    <text x="18" y="108" class="sans" font-size="12" fill="#9299a3">e exportação de planilhas.</text>
+    <text x="18" y="76" class="sans" font-size="12" fill="#9299a3">Controle de ativos, salas e estoque,</text>
+    <text x="18" y="92" class="sans" font-size="12" fill="#9299a3">preventivas por unidade, painel</text>
+    <text x="18" y="108" class="sans" font-size="12" fill="#9299a3">regional e exportação de planilhas.</text>
 
     <line x1="18" y1="124" x2="250" y2="124" stroke="rgba(255,255,255,0.10)" stroke-width="1" />
     <text x="18" y="142" class="sans" font-size="10.5" fill="#7f8996">Escopo: regras, interface e operação</text>
@@ -138,7 +138,7 @@
     </g>
 
     <text x="350" y="33" class="sans" font-size="16" font-weight="700" fill="#16181d">Violet</text>
-    <text x="536" y="33" text-anchor="end" class="sans" font-size="11" font-weight="600" fill="#2a9d63">Ativo</text>
+    <text x="536" y="33" text-anchor="end" class="sans" font-size="11" font-weight="600" fill="#1b7a4b">Ativo</text>
     <text x="350" y="49" class="sans" font-size="11.5" font-weight="400" fill="#545a66">Mapão e gestão acadêmica</text>
 
     <text x="304" y="76" class="sans" font-size="12" fill="#545a66">Grade diária de aulas, conflitos,</text>
@@ -147,7 +147,7 @@
 
     <line x1="304" y1="124" x2="536" y2="124" stroke="rgba(20,24,40,0.10)" stroke-width="1" />
     <text x="304" y="142" class="sans" font-size="10.5" fill="#666c78">Escopo: fluxo de salas, UI e deploy</text>
-    <text x="304" y="160" class="sans" font-size="10.5" font-weight="500" fill="#1c8596">Em uso diário · Repo privado</text>
+    <text x="304" y="160" class="sans" font-size="10.5" font-weight="500" fill="#146c7a">Em uso diário · Repo privado</text>
   </g>
 
   <!-- Col 3: Hype (standalone borderless Pulso lavender card) -->
@@ -164,7 +164,7 @@
     <circle cx="608" cy="36" r="1.6" fill="#FFFFFF" />
 
     <text x="636" y="33" class="sans" font-size="16" font-weight="700" fill="#16132B">Hype</text>
-    <text x="822" y="33" text-anchor="end" class="sans" font-size="11" font-weight="600" fill="#c78a1a">Em dev</text>
+    <text x="822" y="33" text-anchor="end" class="sans" font-size="11" font-weight="600" fill="#9a6700">Em dev</text>
     <text x="636" y="49" class="sans" font-size="11.5" font-weight="400" fill="#5A5675">Eventos gamificados</text>
 
     <text x="590" y="76" class="sans" font-size="12" fill="#5A5675">Check-in por QR, quizzes, missões,</text>
@@ -173,6 +173,6 @@
 
     <line x1="590" y1="124" x2="822" y2="124" stroke="#E6E3F2" stroke-width="1" />
     <text x="590" y="142" class="sans" font-size="10.5" fill="#6E698A">Escopo: mecânicas, telas e testes</text>
-    <text x="590" y="160" class="sans" font-size="10.5" font-weight="500" fill="#6D4AFF">Projeto autoral · Em desenvolvimento</text>
+    <text x="590" y="160" class="sans" font-size="10.5" font-weight="500" fill="#6D4AFF">Projeto autoral · Repo privado</text>
   </g>
 </svg>

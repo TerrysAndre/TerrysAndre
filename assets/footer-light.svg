@@ -14,7 +14,7 @@
         100% { transform: translateX(860px); }
       }
       @media (prefers-reduced-motion: reduce) {
-        .progress-bar { animation: none !important; }
+        .progress-bar { animation: none !important; opacity: 0 !important; }
       }
     </style>
   </defs>
