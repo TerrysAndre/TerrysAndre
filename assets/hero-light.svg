@@ -1,467 +1,579 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="228" viewBox="0 0 840 228" role="img" aria-label="André Araújo — Portfólio com temas Violet, Hype, Tanya e Micro">
-  <defs>
-    <clipPath id="card-clip">
-      <rect x="0" y="0" width="840" height="228" rx="18" />
-    </clipPath>
-    <clipPath id="caption-clip">
-      <rect x="646" y="168" width="192" height="24" />
-    </clipPath>
-    <linearGradient id="edge-mask-grad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#000000" />
-      <stop offset="11%" stop-color="#ffffff" />
-      <stop offset="89%" stop-color="#ffffff" />
-      <stop offset="100%" stop-color="#000000" />
-    </linearGradient>
-    <mask id="bg-edge-fade">
-      <rect x="0" y="0" width="840" height="228" fill="url(#edge-mask-grad)" />
-    </mask>
-    <radialGradient id="micro-glow" cx="32%" cy="56%" r="54%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.13" />
-      <stop offset="48%" stop-color="#ffffff" stop-opacity="0.035" />
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
-    </radialGradient>
-    <linearGradient id="micro-wave-fill" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.06" />
-      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.015" />
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
-    </linearGradient>
-    <radialGradient id="hype-glow" cx="26%" cy="48%" r="52%">
-      <stop offset="0%" stop-color="#6D4AFF" stop-opacity="0.15" />
-      <stop offset="52%" stop-color="#6D4AFF" stop-opacity="0.04" />
-      <stop offset="100%" stop-color="#6D4AFF" stop-opacity="0" />
-    </radialGradient>
-    <style>
-      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
-
-      /* Synchronized 18s cycle (4.5s per project: Violet -> Hype -> Tanya -> Micro) */
-      .hero-card {
-        fill: #f4f5f7;
-        animation: card-theme 18s ease-in-out infinite;
-      }
-      .hero-pill {
-        fill: #e5e8ee;
-        animation: surface-theme 18s ease-in-out infinite;
-      }
-      .hero-title {
-        fill: #16181d;
-        animation: text-theme 18s ease-in-out infinite;
-      }
-      .hero-muted {
-        fill: #545a66;
-        animation: muted-theme 18s ease-in-out infinite;
-      }
-      .hero-faint {
-        fill: #666c78;
-        animation: faint-theme 18s ease-in-out infinite;
-      }
-      .hero-divider {
-        stroke: rgba(20,24,40,0.10);
-        animation: divider-theme 18s ease-in-out infinite;
-      }
-      .hero-progress {
-        fill: #29adc2;
-        transform-origin: 0px 0px;
-        animation: progress-fill 4.5s linear infinite, accent-theme 18s ease-in-out infinite;
-      }
-      .hero-sweep {
-        fill: #29adc2;
-        opacity: 0;
-        animation: sweep-wipe 4.5s ease-in-out infinite, accent-theme 18s ease-in-out infinite;
-      }
-
-      /* Logo slot entrance/exit motion */
-      .slot-1 { opacity: 1; animation: slot-1 18s cubic-bezier(0.2, 0.75, 0.25, 1) infinite; }
-      .slot-2 { opacity: 0; animation: slot-2 18s cubic-bezier(0.2, 0.75, 0.25, 1) infinite; }
-      .slot-3 { opacity: 0; animation: slot-3 18s cubic-bezier(0.2, 0.75, 0.25, 1) infinite; }
-      .slot-4 { opacity: 0; animation: slot-4 18s cubic-bezier(0.2, 0.75, 0.25, 1) infinite; }
-
-      /* Vertical ticker captions */
-      .cap-1 { opacity: 1; animation: cap-1 18s cubic-bezier(0.2, 0.75, 0.25, 1) infinite; }
-      .cap-2 { opacity: 0; animation: cap-2 18s cubic-bezier(0.2, 0.75, 0.25, 1) infinite; }
-      .cap-3 { opacity: 0; animation: cap-3 18s cubic-bezier(0.2, 0.75, 0.25, 1) infinite; }
-      .cap-4 { opacity: 0; animation: cap-4 18s cubic-bezier(0.2, 0.75, 0.25, 1) infinite; }
-
-      /* Synchronized ambient backdrop layers (Hype + Micro only; Violet e Tanya stay pure flat) */
-      .bg-2 { opacity: 0; animation: bg-2 18s ease-in-out infinite; }
-      .bg-4 { opacity: 0; animation: bg-4 18s ease-in-out infinite; }
-
-      /* Seamless Micro soundwave drifts */
-      .wave-a { animation: wave-shift-420 6.8s linear infinite; }
-      .wave-b { animation: wave-shift-280-rev 8.4s linear infinite; }
-      .wave-c { animation: wave-shift-210 5.6s linear infinite; }
-
-      /* Hype Pulso expanding ambient ripples */
-      .hype-ring {
-        transform-box: fill-box;
-        transform-origin: center;
-        animation: hype-bg-ripple 3.8s cubic-bezier(0.2, 0.75, 0.25, 1) infinite;
-      }
-      .hype-ring-2 { animation-delay: 1.25s; }
-      .hype-ring-3 { animation-delay: 2.5s; }
-
-      /* Violet 4-loop knot */
-      .violet-spin {
-        transform-origin: 0px 0px;
-        animation: violet-gira 2.4s cubic-bezier(0.65, 0, 0.35, 1) infinite;
-      }
-      .violet-traco path {
-        stroke-dasharray: 1 1;
-        stroke-dashoffset: 1;
-        animation: violet-traco 2.4s cubic-bezier(0.65, 0, 0.35, 1) infinite both;
-      }
-      .violet-traco path:nth-child(2) { animation-delay: 0.12s; }
-      .violet-traco path:nth-child(3) { animation-delay: 0.24s; }
-      .violet-traco path:nth-child(4) { animation-delay: 0.36s; }
-
-      /* Hype Pulso beacon */
-      .hype-pulse {
-        transform-box: fill-box;
-        transform-origin: center;
-        animation: hype-pulse 2s cubic-bezier(0.2, 0.75, 0.25, 1) infinite;
-      }
-
-      /* Tanya 3-layer stack */
-      .tanya-l1 { animation: tanya-stack 2.2s cubic-bezier(0.22, 1, 0.36, 1) 0.36s infinite both; }
-      .tanya-l2 { animation: tanya-stack 2.2s cubic-bezier(0.22, 1, 0.36, 1) 0.18s infinite both; }
-      .tanya-l3 { animation: tanya-stack 2.2s cubic-bezier(0.22, 1, 0.36, 1) 0s infinite both; }
-
-      /* Micro waveform bars */
-      .micro-bar {
-        transform-box: fill-box;
-        transform-origin: center;
-        animation: micro-wave 1.15s ease-in-out infinite alternate;
-      }
-      .mb-outer { animation-delay: 0s; }
-      .mb-mid { animation-delay: 0.14s; }
-      .mb-inner { animation-delay: 0.28s; }
-      .mb-center { animation-delay: 0.42s; }
-
-      @keyframes card-theme {
-        0%, 21.5% { fill: #f4f5f7; }
-        25%, 46.5% { fill: #F3F1FA; }
-        50%, 71.5% { fill: #151921; }
-        75%, 96.5% { fill: #08080a; }
-        100% { fill: #f4f5f7; }
-      }
-      @keyframes surface-theme {
-        0%, 21.5% { fill: #e5e8ee; }
-        25%, 46.5% { fill: #FFFFFF; }
-        50%, 71.5% { fill: #202632; }
-        75%, 96.5% { fill: #141418; }
-        100% { fill: #e5e8ee; }
-      }
-      @keyframes text-theme {
-        0%, 21.5% { fill: #16181d; }
-        25%, 46.5% { fill: #16132B; }
-        50%, 71.5% { fill: #f2f4f7; }
-        75%, 96.5% { fill: #ffffff; }
-        100% { fill: #16181d; }
-      }
-      @keyframes muted-theme {
-        0%, 21.5% { fill: #545a66; }
-        25%, 46.5% { fill: #5A5675; }
-        50%, 71.5% { fill: #9299a3; }
-        75%, 96.5% { fill: #d4d4d4; }
-        100% { fill: #545a66; }
-      }
-      @keyframes faint-theme {
-        0%, 21.5% { fill: #666c78; }
-        25%, 46.5% { fill: #6E698A; }
-        50%, 71.5% { fill: #7f8996; }
-        75%, 96.5% { fill: #a3a3a3; }
-        100% { fill: #666c78; }
-      }
-      @keyframes divider-theme {
-        0%, 21.5% { stroke: rgba(20,24,40,0.10); }
-        25%, 46.5% { stroke: #E6E3F2; }
-        50%, 71.5% { stroke: rgba(255,255,255,0.10); }
-        75%, 96.5% { stroke: rgba(255,255,255,0.14); }
-        100% { stroke: rgba(20,24,40,0.10); }
-      }
-      @keyframes accent-theme {
-        0%, 21.5% { fill: #29adc2; }
-        25%, 46.5% { fill: #6D4AFF; }
-        50%, 71.5% { fill: #3478f6; }
-        75%, 96.5% { fill: #ffffff; }
-        100% { fill: #29adc2; }
-      }
-
-      @keyframes progress-fill {
-        0% { transform: scaleX(0); opacity: 0.95; }
-        86% { transform: scaleX(1); opacity: 0.95; }
-        96% { transform: scaleX(1); opacity: 0; }
-        100% { transform: scaleX(0); opacity: 0; }
-      }
-      @keyframes sweep-wipe {
-        0%, 84% { transform: translateX(0); opacity: 0; }
-        92% { transform: translateX(540px); opacity: 0.08; }
-        100% { transform: translateX(1080px); opacity: 0; }
-      }
-
-      @keyframes slot-1 {
-        0%, 21.5% { opacity: 1; transform: translateY(0) scale(1); }
-        24.5% { opacity: 0; transform: translateY(-10px) scale(0.92); }
-        25%, 96.5% { opacity: 0; transform: translateY(10px) scale(0.90); }
-        100% { opacity: 1; transform: translateY(0) scale(1); }
-      }
-      @keyframes slot-2 {
-        0%, 21.5% { opacity: 0; transform: translateY(10px) scale(0.90); }
-        25%, 46.5% { opacity: 1; transform: translateY(0) scale(1); }
-        49.5%, 100% { opacity: 0; transform: translateY(-10px) scale(0.92); }
-      }
-      @keyframes slot-3 {
-        0%, 46.5% { opacity: 0; transform: translateY(10px) scale(0.90); }
-        50%, 71.5% { opacity: 1; transform: translateY(0) scale(1); }
-        74.5%, 100% { opacity: 0; transform: translateY(-10px) scale(0.92); }
-      }
-      @keyframes slot-4 {
-        0%, 71.5% { opacity: 0; transform: translateY(10px) scale(0.90); }
-        75%, 96.5% { opacity: 1; transform: translateY(0) scale(1); }
-        99.5%, 100% { opacity: 0; transform: translateY(-10px) scale(0.92); }
-      }
-
-      @keyframes cap-1 {
-        0%, 21.5% { opacity: 1; transform: translateY(0); }
-        24.5% { opacity: 0; transform: translateY(-14px); }
-        25%, 96.5% { opacity: 0; transform: translateY(14px); }
-        100% { opacity: 1; transform: translateY(0); }
-      }
-      @keyframes cap-2 {
-        0%, 21.5% { opacity: 0; transform: translateY(14px); }
-        25%, 46.5% { opacity: 1; transform: translateY(0); }
-        49.5%, 100% { opacity: 0; transform: translateY(-14px); }
-      }
-      @keyframes cap-3 {
-        0%, 46.5% { opacity: 0; transform: translateY(14px); }
-        50%, 71.5% { opacity: 1; transform: translateY(0); }
-        74.5%, 100% { opacity: 0; transform: translateY(-14px); }
-      }
-      @keyframes cap-4 {
-        0%, 71.5% { opacity: 0; transform: translateY(14px); }
-        75%, 96.5% { opacity: 1; transform: translateY(0); }
-        99.5%, 100% { opacity: 0; transform: translateY(-14px); }
-      }
-
-      @keyframes violet-gira {
-        from { transform: rotate(0deg); }
-        to { transform: rotate(90deg); }
-      }
-      @keyframes violet-traco {
-        0% { stroke-dashoffset: 1; }
-        30%, 62% { stroke-dashoffset: 0; }
-        88%, 100% { stroke-dashoffset: -1; }
-      }
-      @keyframes hype-pulse {
-        0% { transform: scale(1); opacity: 0.78; }
-        100% { transform: scale(2.15); opacity: 0; }
-      }
-      @keyframes tanya-stack {
-        0% { opacity: 0; transform: translateY(-9px); }
-        22%, 62% { opacity: 1; transform: translateY(0); }
-        84%, 100% { opacity: 0; transform: translateY(4px); }
-      }
-      @keyframes micro-wave {
-        from { transform: scaleY(0.55); }
-        to { transform: scaleY(1); }
-      }
-
-      @keyframes bg-2 {
-        0%, 21.5% { opacity: 0; }
-        25%, 46.5% { opacity: 1; }
-        50%, 100% { opacity: 0; }
-      }
-      @keyframes bg-4 {
-        0%, 71.5% { opacity: 0; }
-        75%, 96.5% { opacity: 1; }
-        100% { opacity: 0; }
-      }
-      @keyframes wave-shift-420 {
-        0% { transform: translateX(0); }
-        100% { transform: translateX(-420px); }
-      }
-      @keyframes wave-shift-280-rev {
-        0% { transform: translateX(-280px); }
-        100% { transform: translateX(0); }
-      }
-      @keyframes wave-shift-210 {
-        0% { transform: translateX(0); }
-        100% { transform: translateX(-210px); }
-      }
-      @keyframes hype-bg-ripple {
-        0% { transform: scale(0.45); opacity: 0.24; }
-        100% { transform: scale(2.4); opacity: 0; }
-      }
-
-      @media (prefers-reduced-motion: reduce) {
-        .hero-card, .hero-pill, .hero-title, .hero-muted, .hero-faint,
-        .hero-divider, .hero-progress, .hero-sweep,
-        .slot-1, .slot-2, .slot-3, .slot-4,
-        .cap-1, .cap-2, .cap-3, .cap-4,
-        .bg-2, .bg-4,
-        .wave-a, .wave-b, .wave-c, .hype-ring,
-        .violet-spin, .violet-traco path, .hype-pulse,
-        .tanya-l1, .tanya-l2, .tanya-l3, .micro-bar {
-          animation: none !important;
-          transform: none !important;
-        }
-        .slot-1, .cap-1 { opacity: 1 !important; }
-        .slot-2, .slot-3, .slot-4, .cap-2, .cap-3, .cap-4, .bg-2, .bg-4 { opacity: 0 !important; }
-        .violet-traco path { stroke-dasharray: none !important; stroke-dashoffset: 0 !important; }
-        .hero-progress { transform: scaleX(1) !important; opacity: 0.95 !important; fill: #29adc2 !important; }
-        .hero-sweep, .hype-pulse, .hype-ring { opacity: 0 !important; }
-      }
-    </style>
-  </defs>
-
-  <!-- Morphing card background -->
-  <rect class="hero-card" x="0" y="0" width="840" height="228" rx="18" />
-
-  <!-- Synchronized ambient background effects behind name (Hype + Micro only; Violet e Tanya stay pure flat) -->
-  <g clip-path="url(#card-clip)">
-    <g mask="url(#bg-edge-fade)">
-      <!-- Hype: Pulso expanding ripples behind name -->
-      <g class="bg-2">
-        <rect x="0" y="0" width="840" height="228" fill="url(#hype-glow)" />
-        <circle cx="195" cy="108" r="92" fill="none" stroke="#6D4AFF" stroke-opacity="0.08" stroke-width="1" />
-        <circle class="hype-ring" cx="195" cy="108" r="56" fill="none" stroke="#6D4AFF" stroke-width="1.4" />
-        <circle class="hype-ring hype-ring-2" cx="195" cy="108" r="56" fill="none" stroke="#6D4AFF" stroke-width="1.4" />
-        <circle class="hype-ring hype-ring-3" cx="195" cy="108" r="56" fill="none" stroke="#6D4AFF" stroke-width="1.4" />
-      </g>
-
-      <!-- Micro: AmbientSoundwaves -->
-      <g class="bg-4">
-        <rect x="0" y="0" width="840" height="228" fill="url(#micro-glow)" />
-        <g class="wave-a">
-          <path d="M0 114 Q105 70 210 114 T420 114 T630 114 T840 114 T1050 114 T1260 114 T1470 114 T1680 114 L1680 228 L0 228 Z" fill="url(#micro-wave-fill)" />
-          <path d="M0 114 Q105 70 210 114 T420 114 T630 114 T840 114 T1050 114 T1260 114 T1470 114 T1680 114" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1.4" />
-        </g>
-        <g class="wave-b">
-          <path d="M0 124 Q70 92 140 124 T280 124 T420 124 T560 124 T700 124 T840 124 T980 124 T1120 124 T1260 124 T1400 124 T1540 124 T1680 124" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.1" />
-        </g>
-        <g class="wave-c">
-          <path d="M0 102 Q52.5 80 105 102 T210 102 T315 102 T420 102 T525 102 T630 102 T735 102 T840 102 T945 102 T1050 102 T1155 102 T1260 102 T1365 102 T1470 102 T1575 102 T1680 102" fill="none" stroke="#ffffff" stroke-opacity="0.09" stroke-width="0.9" />
-        </g>
-      </g>
-    </g>
-  </g>
-
-  <!-- Synchronized phase progress bar + subtle transition sheen wipe -->
-  <g clip-path="url(#card-clip)">
-    <g transform="translate(0, 0)">
-      <rect class="hero-progress" x="0" y="0" width="840" height="2.5" />
-    </g>
-    <rect class="hero-sweep" x="-180" y="0" width="180" height="228" />
-  </g>
-
-  <!-- Status pill -->
-  <rect class="hero-pill" x="36" y="30" width="224" height="28" rx="14" />
-  <text x="148" y="48" text-anchor="middle" class="sans hero-muted" font-size="12" font-weight="500">Disponível · Estágio ou Dev Jr</text>
-
-  <!-- Main identity -->
-  <text x="36" y="106" class="sans hero-title" font-size="34" font-weight="700" letter-spacing="-0.6">André Araújo</text>
-  <text x="36" y="136" class="sans hero-muted" font-size="16" font-weight="500">Dev em formação · Web, Sistemas &amp; Automação</text>
-  <text x="36" y="166" class="sans hero-faint" font-size="13" font-weight="400">JavaScript · Node.js · Java · C · GML · Batch</text>
-
-  <!-- Bottom hairline + caption -->
-  <line class="hero-divider" x1="36" y1="188" x2="640" y2="188" stroke-width="1" />
-  <text x="36" y="206" class="sans hero-faint" font-size="11.5" font-weight="500">Apps no ar, extensões, jogos 2D e sistemas internos</text>
-
-  <!-- Centered logo stage -->
-  <g transform="translate(742, 98)">
-    <!-- Slot 1: Violet (exact 4-loop knot, crisper base) -->
-    <g class="slot-1">
-      <g transform="scale(1.75)">
-        <g class="violet-spin">
-          <g transform="translate(-20, -20)">
-            <g opacity="0.22" transform="translate(20 20) scale(0.78) rotate(45) translate(-20 -20)" fill="none" stroke="#16181d" stroke-width="4.9" stroke-linecap="butt">
-              <path pathLength="1" d="M15.5,20 V9.5 A6,6 0 1 0 9.5,15.5 H11" />
-              <path pathLength="1" d="M15.5,20 V9.5 A6,6 0 1 0 9.5,15.5 H11" transform="rotate(90 20 20)" />
-              <path pathLength="1" d="M15.5,20 V9.5 A6,6 0 1 0 9.5,15.5 H11" transform="rotate(180 20 20)" />
-              <path pathLength="1" d="M15.5,20 V9.5 A6,6 0 1 0 9.5,15.5 H11" transform="rotate(270 20 20)" />
-            </g>
-            <g class="violet-traco" transform="translate(20 20) scale(0.78) rotate(45) translate(-20 -20)" fill="none" stroke="#16181d" stroke-width="4.9" stroke-linecap="butt">
-              <path pathLength="1" d="M15.5,20 V9.5 A6,6 0 1 0 9.5,15.5 H11" />
-              <path pathLength="1" d="M15.5,20 V9.5 A6,6 0 1 0 9.5,15.5 H11" transform="rotate(90 20 20)" />
-              <path pathLength="1" d="M15.5,20 V9.5 A6,6 0 1 0 9.5,15.5 H11" transform="rotate(180 20 20)" />
-              <path pathLength="1" d="M15.5,20 V9.5 A6,6 0 1 0 9.5,15.5 H11" transform="rotate(270 20 20)" />
-            </g>
-          </g>
-        </g>
-      </g>
-    </g>
-
-    <!-- Slot 2: Hype (Pulso live beacon) -->
-    <g class="slot-2">
-      <circle class="hype-pulse" cx="0" cy="0" r="14" fill="none" stroke="#6D4AFF" stroke-width="2.6" />
-      <circle cx="0" cy="0" r="18" fill="none" stroke="#16132B" opacity="0.16" stroke-width="1.6" />
-      <g transform="rotate(45)">
-        <rect x="-10" y="-10" width="20" height="20" rx="5" fill="#6D4AFF" />
-      </g>
-      <circle cx="0" cy="0" r="3.2" fill="#FFFFFF" />
-    </g>
-
-    <!-- Slot 3: Tanya (3-layer isometric stack) -->
-    <g class="slot-3">
-      <g transform="translate(0, -13)">
-        <g class="tanya-l1">
-          <g transform="scale(1 0.86) rotate(45)">
-            <rect x="-18" y="-18" width="36" height="36" rx="9" fill="#8b9099" />
-          </g>
-        </g>
-      </g>
-      <g transform="translate(0, -1)">
-        <g class="tanya-l2">
-          <g transform="scale(1 0.86) rotate(45)">
-            <rect x="-18" y="-18" width="36" height="36" rx="9" fill="#c9ccd1" />
-          </g>
-        </g>
-      </g>
-      <g transform="translate(0, 11)">
-        <g class="tanya-l3">
-          <g transform="scale(1 0.86) rotate(45)">
-            <rect x="-18" y="-18" width="36" height="36" rx="9" fill="#f2f4f7" />
-          </g>
-        </g>
-      </g>
-    </g>
-
-    <!-- Slot 4: Micro (exact 7-bar + 2-bridge waveform) -->
-    <g class="slot-4">
-      <g transform="scale(1.25) translate(-32, -24)" fill="#ffffff">
-        <rect class="micro-bar mb-outer" x="4" y="19.5" width="4.8" height="9" rx="2.4" />
-        <rect class="micro-bar mb-mid" x="12.6" y="14.5" width="4.8" height="19" rx="2.4" />
-        <rect class="micro-bar mb-inner" x="21.2" y="10.5" width="4.8" height="27" rx="2.4" />
-        <rect x="15" y="21.2" width="8.6" height="5.6" rx="1.2" />
-        <rect class="micro-bar mb-center" x="29.6" y="5.5" width="4.8" height="37" rx="2.4" />
-        <rect class="micro-bar mb-inner" x="38" y="10.5" width="4.8" height="27" rx="2.4" />
-        <rect class="micro-bar mb-mid" x="46.6" y="14.5" width="4.8" height="19" rx="2.4" />
-        <rect x="40.4" y="21.2" width="8.6" height="5.6" rx="1.2" />
-        <rect class="micro-bar mb-outer" x="55.2" y="19.5" width="4.8" height="9" rx="2.4" />
-      </g>
-    </g>
-  </g>
-
-  <!-- Vertical slot ticker captions -->
-  <g clip-path="url(#caption-clip)">
-    <g transform="translate(742, 184)">
-      <g class="cap-1">
-        <text x="0" y="0" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#545a66">Violet · Mapão &amp; Salas</text>
-      </g>
-    </g>
-    <g transform="translate(742, 184)">
-      <g class="cap-2">
-        <text x="0" y="0" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#5A5675">Hype · Eventos ao Vivo</text>
-      </g>
-    </g>
-    <g transform="translate(742, 184)">
-      <g class="cap-3">
-        <text x="0" y="0" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#9299a3">Tanya · Gestão de TI</text>
-      </g>
-    </g>
-    <g transform="translate(742, 184)">
-      <g class="cap-4">
-        <text x="0" y="0" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#d4d4d4">Micro · Microfone LAN</text>
-      </g>
-    </g>
-  </g>
+<defs>
+<clipPath id="card-clip">
+<rect x="0" y="0" width="840" height="228" rx="18" />
+</clipPath>
+<clipPath id="caption-clip">
+<rect x="646" y="168" width="192" height="24" />
+</clipPath>
+<linearGradient id="edge-mask-grad" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0%" stop-color="#000000" />
+<stop offset="10%" stop-color="#ffffff" />
+<stop offset="88%" stop-color="#ffffff" />
+<stop offset="100%" stop-color="#000000" />
+</linearGradient>
+<mask id="bg-edge-fade">
+<rect x="0" y="0" width="840" height="228" fill="url(#edge-mask-grad)" />
+</mask>
+<radialGradient id="micro-glow" cx="44%" cy="56%" r="54%">
+<stop offset="0%" stop-color="#ffffff" stop-opacity="0.13" />
+<stop offset="48%" stop-color="#ffffff" stop-opacity="0.035" />
+<stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+</radialGradient>
+<linearGradient id="micro-wave-fill" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#ffffff" stop-opacity="0.06" />
+<stop offset="55%" stop-color="#ffffff" stop-opacity="0.015" />
+<stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+</linearGradient>
+<radialGradient id="hype-glow" cx="63%" cy="48%" r="44%">
+<stop offset="0%" stop-color="#6D4AFF" stop-opacity="0.11" />
+<stop offset="52%" stop-color="#6D4AFF" stop-opacity="0.03" />
+<stop offset="100%" stop-color="#6D4AFF" stop-opacity="0" />
+</radialGradient>
+<style>
+.sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+/* Synchronized 18s cycle (4.5s per project: Violet -> Hype -> Tanya -> Micro) */
+.hero-card {
+fill: #f4f5f7;
+animation: card-theme 18s ease-in-out infinite;
+}
+.hero-pill {
+fill: #e5e8ee;
+animation: surface-theme 18s ease-in-out infinite;
+}
+.hero-title {
+fill: #16181d;
+animation: text-theme 18s ease-in-out infinite;
+}
+.hero-muted {
+fill: #545a66;
+animation: muted-theme 18s ease-in-out infinite;
+}
+.hero-faint {
+fill: #666c78;
+animation: faint-theme 18s ease-in-out infinite;
+}
+.hero-divider {
+stroke: rgba(20,24,40,0.10);
+animation: divider-theme 18s ease-in-out infinite;
+}
+.hero-progress {
+fill: #29adc2;
+transform-origin: 0px 0px;
+animation: progress-fill 4.5s linear infinite, accent-theme 18s ease-in-out infinite;
+}
+.hero-sweep {
+fill: #29adc2;
+opacity: 0;
+animation: sweep-wipe 4.5s ease-in-out infinite, accent-theme 18s ease-in-out infinite;
+}
+/* Logo slot entrance/exit motion */
+.slot-1 { opacity: 1; animation: slot-1 18s cubic-bezier(0.2, 0.75, 0.25, 1) infinite; }
+.slot-2 { opacity: 0; animation: slot-2 18s cubic-bezier(0.2, 0.75, 0.25, 1) infinite; }
+.slot-3 { opacity: 0; animation: slot-3 18s cubic-bezier(0.2, 0.75, 0.25, 1) infinite; }
+.slot-4 { opacity: 0; animation: slot-4 18s cubic-bezier(0.2, 0.75, 0.25, 1) infinite; }
+/* Vertical ticker captions */
+.cap-1 { opacity: 1; animation: cap-1 18s cubic-bezier(0.2, 0.75, 0.25, 1) infinite; }
+.cap-2 { opacity: 0; animation: cap-2 18s cubic-bezier(0.2, 0.75, 0.25, 1) infinite; }
+.cap-3 { opacity: 0; animation: cap-3 18s cubic-bezier(0.2, 0.75, 0.25, 1) infinite; }
+.cap-4 { opacity: 0; animation: cap-4 18s cubic-bezier(0.2, 0.75, 0.25, 1) infinite; }
+/* Synchronized ambient backdrop layers (Violet, Hype, Tanya, Micro) */
+.bg-1 { opacity: 1; animation: bg-1 18s ease-in-out infinite; }
+.bg-2 { opacity: 0; animation: bg-2 18s ease-in-out infinite; }
+.bg-3 { opacity: 0; animation: bg-3 18s ease-in-out infinite; }
+.bg-4 { opacity: 0; animation: bg-4 18s ease-in-out infinite; }
+/* Violet: academic Mapao schedule glide, open book and cap */
+.v-track-1 { animation: v-glide 10s ease-in-out infinite; }
+.v-track-2 { animation: v-glide 11s ease-in-out -4s infinite; }
+.v-agora { animation: v-agora 14s ease-in-out infinite; }
+.v-book-float { animation: v-float 7s ease-in-out infinite; }
+.v-cap-float { animation: v-float 8.6s ease-in-out -2.5s infinite; }
+.v-book-trace { stroke-dasharray: 0.30 0.70; animation: v-trace 7.5s linear infinite; }
+/* Hype Pulso expanding ambient ripples and confetti drift */
+.hype-ring {
+transform-box: fill-box;
+transform-origin: center;
+animation: hype-bg-ripple 3.8s cubic-bezier(0.2, 0.75, 0.25, 1) infinite;
+}
+.hype-ring-2 { animation-delay: 1.25s; }
+.hype-ring-3 { animation-delay: 2.5s; }
+.hype-conf-1 { animation: hype-drift 5.6s ease-in-out infinite alternate; }
+.hype-conf-2 { animation: hype-drift 6.8s ease-in-out -2.2s infinite alternate-reverse; }
+/* Tanya: IT topology, telemetry packet, Wifi arcs and QR scanline */
+.tanya-uplink { stroke-dasharray: 7 5; animation: tanya-uplink 6.5s linear infinite; }
+.tanya-packet { stroke-dasharray: 18 220; animation: tanya-packet 5.8s cubic-bezier(0.2, 0.75, 0.25, 1) infinite; }
+.tanya-arc-1 { animation: tanya-arc 4.4s ease-in-out infinite; }
+.tanya-arc-2 { animation: tanya-arc 4.4s ease-in-out 0.45s infinite; }
+.tanya-scan { animation: tanya-scan 3.6s ease-in-out infinite alternate; }
+/* Seamless Micro soundwave drifts */
+.wave-a { animation: wave-shift-420 6.8s linear infinite; }
+.wave-b { animation: wave-shift-280-rev 8.4s linear infinite; }
+.wave-c { animation: wave-shift-210 5.6s linear infinite; }
+/* Violet 4-loop knot */
+.violet-spin {
+transform-origin: 0px 0px;
+animation: violet-gira 2.4s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+}
+.violet-traco path {
+stroke-dasharray: 1 1;
+stroke-dashoffset: 1;
+animation: violet-traco 2.4s cubic-bezier(0.65, 0, 0.35, 1) infinite both;
+}
+.violet-traco path:nth-child(2) { animation-delay: 0.12s; }
+.violet-traco path:nth-child(3) { animation-delay: 0.24s; }
+.violet-traco path:nth-child(4) { animation-delay: 0.36s; }
+/* Hype Pulso beacon */
+.hype-pulse {
+transform-box: fill-box;
+transform-origin: center;
+animation: hype-pulse 2s cubic-bezier(0.2, 0.75, 0.25, 1) infinite;
+}
+/* Tanya 3-layer stack */
+.tanya-l1 { animation: tanya-stack 2.2s cubic-bezier(0.22, 1, 0.36, 1) 0.36s infinite both; }
+.tanya-l2 { animation: tanya-stack 2.2s cubic-bezier(0.22, 1, 0.36, 1) 0.18s infinite both; }
+.tanya-l3 { animation: tanya-stack 2.2s cubic-bezier(0.22, 1, 0.36, 1) 0s infinite both; }
+/* Micro waveform bars */
+.micro-bar {
+transform-box: fill-box;
+transform-origin: center;
+animation: micro-wave 1.15s ease-in-out infinite alternate;
+}
+.mb-outer { animation-delay: 0s; }
+.mb-mid { animation-delay: 0.14s; }
+.mb-inner { animation-delay: 0.28s; }
+.mb-center { animation-delay: 0.42s; }
+@keyframes card-theme {
+0%, 21.5% { fill: #f4f5f7; }
+25%, 46.5% { fill: #F3F1FA; }
+50%, 71.5% { fill: #151921; }
+75%, 96.5% { fill: #08080a; }
+100% { fill: #f4f5f7; }
+}
+@keyframes surface-theme {
+0%, 21.5% { fill: #e5e8ee; }
+25%, 46.5% { fill: #FFFFFF; }
+50%, 71.5% { fill: #202632; }
+75%, 96.5% { fill: #141418; }
+100% { fill: #e5e8ee; }
+}
+@keyframes text-theme {
+0%, 21.5% { fill: #16181d; }
+25%, 46.5% { fill: #16132B; }
+50%, 71.5% { fill: #f2f4f7; }
+75%, 96.5% { fill: #ffffff; }
+100% { fill: #16181d; }
+}
+@keyframes muted-theme {
+0%, 21.5% { fill: #545a66; }
+25%, 46.5% { fill: #5A5675; }
+50%, 71.5% { fill: #9299a3; }
+75%, 96.5% { fill: #d4d4d4; }
+100% { fill: #545a66; }
+}
+@keyframes faint-theme {
+0%, 21.5% { fill: #666c78; }
+25%, 46.5% { fill: #6E698A; }
+50%, 71.5% { fill: #7f8996; }
+75%, 96.5% { fill: #a3a3a3; }
+100% { fill: #666c78; }
+}
+@keyframes divider-theme {
+0%, 21.5% { stroke: rgba(20,24,40,0.10); }
+25%, 46.5% { stroke: #E6E3F2; }
+50%, 71.5% { stroke: rgba(255,255,255,0.10); }
+75%, 96.5% { stroke: rgba(255,255,255,0.14); }
+100% { stroke: rgba(20,24,40,0.10); }
+}
+@keyframes accent-theme {
+0%, 21.5% { fill: #29adc2; }
+25%, 46.5% { fill: #6D4AFF; }
+50%, 71.5% { fill: #3478f6; }
+75%, 96.5% { fill: #ffffff; }
+100% { fill: #29adc2; }
+}
+@keyframes progress-fill {
+0% { transform: scaleX(0); opacity: 0.95; }
+86% { transform: scaleX(1); opacity: 0.95; }
+96% { transform: scaleX(1); opacity: 0; }
+100% { transform: scaleX(0); opacity: 0; }
+}
+@keyframes sweep-wipe {
+0%, 84% { transform: translateX(0); opacity: 0; }
+92% { transform: translateX(540px); opacity: 0.08; }
+100% { transform: translateX(1080px); opacity: 0; }
+}
+@keyframes slot-1 {
+0%, 21.5% { opacity: 1; transform: translateY(0) scale(1); }
+24.5% { opacity: 0; transform: translateY(-10px) scale(0.92); }
+25%, 96.5% { opacity: 0; transform: translateY(10px) scale(0.90); }
+100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+@keyframes slot-2 {
+0%, 21.5% { opacity: 0; transform: translateY(10px) scale(0.90); }
+25%, 46.5% { opacity: 1; transform: translateY(0) scale(1); }
+49.5%, 100% { opacity: 0; transform: translateY(-10px) scale(0.92); }
+}
+@keyframes slot-3 {
+0%, 46.5% { opacity: 0; transform: translateY(10px) scale(0.90); }
+50%, 71.5% { opacity: 1; transform: translateY(0) scale(1); }
+74.5%, 100% { opacity: 0; transform: translateY(-10px) scale(0.92); }
+}
+@keyframes slot-4 {
+0%, 71.5% { opacity: 0; transform: translateY(10px) scale(0.90); }
+75%, 96.5% { opacity: 1; transform: translateY(0) scale(1); }
+99.5%, 100% { opacity: 0; transform: translateY(-10px) scale(0.92); }
+}
+@keyframes cap-1 {
+0%, 21.5% { opacity: 1; transform: translateY(0); }
+24.5% { opacity: 0; transform: translateY(-14px); }
+25%, 96.5% { opacity: 0; transform: translateY(14px); }
+100% { opacity: 1; transform: translateY(0); }
+}
+@keyframes cap-2 {
+0%, 21.5% { opacity: 0; transform: translateY(14px); }
+25%, 46.5% { opacity: 1; transform: translateY(0); }
+49.5%, 100% { opacity: 0; transform: translateY(-14px); }
+}
+@keyframes cap-3 {
+0%, 46.5% { opacity: 0; transform: translateY(14px); }
+50%, 71.5% { opacity: 1; transform: translateY(0); }
+74.5%, 100% { opacity: 0; transform: translateY(-14px); }
+}
+@keyframes cap-4 {
+0%, 71.5% { opacity: 0; transform: translateY(14px); }
+75%, 96.5% { opacity: 1; transform: translateY(0); }
+99.5%, 100% { opacity: 0; transform: translateY(-14px); }
+}
+@keyframes violet-gira {
+from { transform: rotate(0deg); }
+to { transform: rotate(90deg); }
+}
+@keyframes violet-traco {
+0% { stroke-dashoffset: 1; }
+30%, 62% { stroke-dashoffset: 0; }
+88%, 100% { stroke-dashoffset: -1; }
+}
+@keyframes hype-pulse {
+0% { transform: scale(1); opacity: 0.78; }
+100% { transform: scale(2.15); opacity: 0; }
+}
+@keyframes tanya-stack {
+0% { opacity: 0; transform: translateY(-9px); }
+22%, 62% { opacity: 1; transform: translateY(0); }
+84%, 100% { opacity: 0; transform: translateY(4px); }
+}
+@keyframes micro-wave {
+from { transform: scaleY(0.55); }
+to { transform: scaleY(1); }
+}
+@keyframes bg-1 {
+0%, 21.5% { opacity: 1; }
+25%, 96.5% { opacity: 0; }
+100% { opacity: 1; }
+}
+@keyframes bg-2 {
+0%, 21.5% { opacity: 0; }
+25%, 46.5% { opacity: 1; }
+50%, 100% { opacity: 0; }
+}
+@keyframes bg-3 {
+0%, 46.5% { opacity: 0; }
+50%, 71.5% { opacity: 1; }
+75%, 100% { opacity: 0; }
+}
+@keyframes bg-4 {
+0%, 71.5% { opacity: 0; }
+75%, 96.5% { opacity: 1; }
+100% { opacity: 0; }
+}
+@keyframes tanya-uplink {
+from { stroke-dashoffset: 0; }
+to { stroke-dashoffset: -24; }
+}
+@keyframes tanya-packet {
+0% { stroke-dashoffset: 238; opacity: 0; }
+12% { opacity: 0.34; }
+82% { opacity: 0.34; }
+100% { stroke-dashoffset: 0; opacity: 0; }
+}
+@keyframes tanya-arc {
+0%, 100% { stroke-opacity: 0.08; }
+50% { stroke-opacity: 0.28; }
+}
+@keyframes tanya-scan {
+from { transform: translateY(-7px); }
+to { transform: translateY(7px); }
+}
+@keyframes wave-shift-420 {
+0% { transform: translateX(0); }
+100% { transform: translateX(-420px); }
+}
+@keyframes wave-shift-280-rev {
+0% { transform: translateX(-280px); }
+100% { transform: translateX(0); }
+}
+@keyframes wave-shift-210 {
+0% { transform: translateX(0); }
+100% { transform: translateX(-210px); }
+}
+@keyframes v-glide {
+0%, 100% { transform: translateX(0); }
+50% { transform: translateX(10px); }
+}
+@keyframes v-agora {
+0%, 100% { transform: translateX(-10px); }
+50% { transform: translateX(12px); }
+}
+@keyframes v-float {
+0%, 100% { transform: translateY(0); }
+50% { transform: translateY(-4px); }
+}
+@keyframes v-trace {
+from { stroke-dashoffset: 1; }
+to { stroke-dashoffset: 0; }
+}
+@keyframes hype-bg-ripple {
+0% { transform: scale(0.45); opacity: 0.18; }
+100% { transform: scale(2.1); opacity: 0; }
+}
+@keyframes hype-drift {
+from { transform: translateY(-6px); }
+to { transform: translateY(6px); }
+}
+@media (prefers-reduced-motion: reduce) {
+.hero-card, .hero-pill, .hero-title, .hero-muted, .hero-faint,
+.hero-divider, .hero-progress, .hero-sweep,
+.slot-1, .slot-2, .slot-3, .slot-4,
+.cap-1, .cap-2, .cap-3, .cap-4,
+.bg-1, .bg-2, .bg-3, .bg-4,
+.tanya-uplink, .tanya-packet, .tanya-arc-1, .tanya-arc-2, .tanya-scan,
+.wave-a, .wave-b, .wave-c,
+.v-track-1, .v-track-2, .v-agora, .v-book-float, .v-cap-float, .v-book-trace,
+.hype-ring, .hype-conf-1, .hype-conf-2,
+.violet-spin, .violet-traco path, .hype-pulse,
+.tanya-l1, .tanya-l2, .tanya-l3, .micro-bar {
+animation: none !important;
+transform: none !important;
+}
+.slot-1, .cap-1, .bg-1 { opacity: 1 !important; }
+.slot-2, .slot-3, .slot-4, .cap-2, .cap-3, .cap-4, .bg-2, .bg-3, .bg-4 { opacity: 0 !important; }
+.violet-traco path { stroke-dasharray: none !important; stroke-dashoffset: 0 !important; }
+.hero-progress { transform: scaleX(1) !important; opacity: 0.95 !important; fill: #29adc2 !important; }
+.hero-sweep, .hype-pulse, .tanya-packet, .hype-ring { opacity: 0 !important; }
+}
+</style>
+</defs>
+<!-- Morphing card background -->
+<rect class="hero-card" x="0" y="0" width="840" height="228" rx="18" />
+<!-- Synchronized domain-authentic ambient backdrops (Violet, Hype, Tanya, Micro) -->
+<g clip-path="url(#card-clip)">
+<g mask="url(#bg-edge-fade)">
+<!-- Violet: Academic Mapao schedule, open book, graduation cap and mini calendar -->
+<g class="bg-1">
+<path d="M414 16 V184 M470 16 V184 M526 16 V184 M582 16 V184 M638 16 V184" fill="none" stroke="#16181d" stroke-opacity="0.055" stroke-width="1" />
+<g class="v-agora">
+<line x1="470" y1="18" x2="470" y2="184" stroke="#29adc2" stroke-opacity="0.22" stroke-width="1.25" />
+<rect x="458" y="12" width="24" height="8" rx="4" fill="#29adc2" opacity="0.24" />
+</g>
+<g class="v-track-1">
+<rect x="414" y="50" width="116" height="28" rx="6" fill="#d6ecf3" opacity="0.72" />
+<rect x="414" y="50" width="3" height="28" rx="1.5" fill="#29adc2" opacity="0.62" />
+<rect x="424" y="57" width="64" height="4" rx="2" fill="#16181d" opacity="0.11" />
+<rect x="424" y="65" width="42" height="3.5" rx="1.75" fill="#16181d" opacity="0.07" />
+</g>
+<g class="v-track-2">
+<rect x="436" y="96" width="166" height="34" rx="7" fill="#ffffff" opacity="0.86" />
+<rect x="436" y="96" width="3.5" height="34" rx="1.75" fill="#29adc2" opacity="0.72" />
+<rect x="446" y="103" width="22" height="20" rx="5" fill="#16181d" opacity="0.11" />
+<rect x="476" y="105" width="84" height="4.5" rx="2.25" fill="#16181d" opacity="0.12" />
+<rect x="476" y="114" width="54" height="3.5" rx="1.75" fill="#16181d" opacity="0.07" />
+</g>
+<g transform="translate(556, 20)">
+<g class="v-book-float">
+<g transform="scale(2.2)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M12 5v16" stroke="#29adc2" stroke-opacity="0.28" stroke-width="1.45" />
+<path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" stroke="#29adc2" stroke-opacity="0.28" stroke-width="1.45" />
+<path pathLength="1" class="v-book-trace" d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" stroke="#29adc2" stroke-opacity="0.52" stroke-width="1.55" />
+</g>
+</g>
+</g>
+<g transform="translate(362, 22)">
+<g class="v-cap-float">
+<g transform="rotate(-6) scale(1.5)" fill="none" stroke="#16181d" stroke-opacity="0.11" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" />
+<path d="M22 10v6" />
+<path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" />
+</g>
+</g>
+</g>
+<g transform="translate(552, 140) scale(1.65)">
+<path d="M5 4h14a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z M8 2v3 M16 2v3 M3 9h18" fill="none" stroke="#16181d" stroke-opacity="0.16" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="6" y="12" width="3" height="2.6" rx="0.7" fill="#29adc2" opacity="0.38" />
+<rect x="10.5" y="12" width="3" height="2.6" rx="0.7" fill="#16181d" opacity="0.20" />
+<rect x="15" y="12" width="3" height="2.6" rx="0.7" fill="#29adc2" opacity="0.38" />
+<rect x="10.5" y="16" width="3" height="2.6" rx="0.7" fill="#29adc2" opacity="0.38" />
+</g>
+</g>
+<!-- Hype: Pulso ripples, QR check-in viewfinder, Top-3 podium and confetti tiles -->
+<g class="bg-2">
+<rect x="0" y="0" width="840" height="228" fill="url(#hype-glow)" />
+<circle cx="530" cy="108" r="76" fill="none" stroke="#6D4AFF" stroke-opacity="0.08" stroke-width="1" />
+<circle class="hype-ring" cx="530" cy="108" r="46" fill="none" stroke="#6D4AFF" stroke-width="1.4" />
+<circle class="hype-ring hype-ring-2" cx="530" cy="108" r="46" fill="none" stroke="#6D4AFF" stroke-width="1.4" />
+<circle class="hype-ring hype-ring-3" cx="530" cy="108" r="46" fill="none" stroke="#6D4AFF" stroke-width="1.4" />
+<path d="M500 88 V80 A3 3 0 0 1 503 77 H511 M549 77 H557 A3 3 0 0 1 560 80 V88 M560 128 V136 A3 3 0 0 1 557 139 H549 M511 139 H503 A3 3 0 0 1 500 136 V128" fill="none" stroke="#6D4AFF" stroke-opacity="0.18" stroke-width="1.5" stroke-linecap="round" />
+<rect x="418" y="156" width="20" height="28" rx="4" fill="#6D4AFF" opacity="0.09" />
+<rect x="441" y="142" width="20" height="42" rx="4" fill="#6D4AFF" opacity="0.14" />
+<rect x="464" y="164" width="20" height="20" rx="4" fill="#6D4AFF" opacity="0.07" />
+<g transform="translate(462, 48) rotate(-22)"><g class="hype-conf-1"><rect x="-2.5" y="-4" width="5" height="8" rx="1.5" fill="#6D4AFF" opacity="0.18" /></g></g>
+<g transform="translate(492, 38) rotate(32)"><g class="hype-conf-2"><rect x="-2" y="-3.5" width="4" height="7" rx="1.5" fill="#9A4A06" opacity="0.14" /></g></g>
+<g transform="translate(590, 44) rotate(18)"><g class="hype-conf-1"><rect x="-2.5" y="-4" width="5" height="8" rx="1.5" fill="#6D4AFF" opacity="0.14" /></g></g>
+<g transform="translate(612, 84) rotate(-35)"><g class="hype-conf-2"><rect x="-2" y="-3.5" width="4" height="7" rx="1.5" fill="#6D4AFF" opacity="0.16" /></g></g>
+<g transform="translate(588, 154) rotate(26)"><g class="hype-conf-1"><rect x="-2.5" y="-4" width="5" height="8" rx="1.5" fill="#6D4AFF" opacity="0.12" /></g></g>
+<g transform="translate(446, 98) rotate(14)"><g class="hype-conf-2"><rect x="-2" y="-3.5" width="4" height="7" rx="1.5" fill="#6D4AFF" opacity="0.13" /></g></g>
+</g>
+<!-- Tanya: orthogonal IT topology, preventive ring, QR viewfinder and HealthChart sparkline -->
+<g class="bg-3">
+<path d="M494 39 H538 M494 49 H538 M502 42 V46 M508 42 V46 M514 42 V46" fill="none" stroke="#3478f6" stroke-opacity="0.24" stroke-width="1.5" stroke-linecap="round" />
+<path class="tanya-uplink" d="M392 24 H474 Q480 24 480 30 V38 Q480 44 486 44 H492 M540 44 H604 Q610 44 610 50 V66" fill="none" stroke="#3478f6" stroke-opacity="0.20" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M516 54 V100 M516 100 H430 Q424 100 424 106 V132 M516 100 V132 M516 100 H604 Q610 100 610 106 V132" fill="none" stroke="#9299a3" stroke-opacity="0.16" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path class="tanya-packet" d="M516 54 V100 H430 Q424 100 424 106 V132" fill="none" stroke="#3478f6" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<path class="tanya-arc-1" d="M603 82 A9 9 0 0 1 617 82" fill="none" stroke="#3478f6" stroke-width="1.5" stroke-linecap="round" />
+<path class="tanya-arc-2" d="M598 77 A15 15 0 0 1 622 77" fill="none" stroke="#3478f6" stroke-width="1.5" stroke-linecap="round" />
+<path d="M412 140 H436 A3 3 0 0 1 439 143 V157 A3 3 0 0 1 436 160 H412 A3 3 0 0 1 409 157 V143 A3 3 0 0 1 412 140 Z M424 160 V166 M416 166 H432" fill="none" stroke="#9299a3" stroke-opacity="0.20" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="516" cy="154" r="15" fill="none" stroke="#9299a3" stroke-opacity="0.12" stroke-width="1.75" />
+<circle cx="516" cy="154" r="15" fill="none" stroke="#3478f6" stroke-opacity="0.26" stroke-width="1.75" stroke-dasharray="64 95" stroke-dashoffset="16" stroke-linecap="round" />
+<path d="M510 154 L514.5 158.5 L522.5 149.5" fill="none" stroke="#2fa36b" stroke-opacity="0.30" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M596 146 V142 A2 2 0 0 1 598 140 H602 M618 140 H622 A2 2 0 0 1 624 142 V146 M624 162 V166 A2 2 0 0 1 622 168 H618 M602 168 H598 A2 2 0 0 1 596 166 V162" fill="none" stroke="#9299a3" stroke-opacity="0.20" stroke-width="1.5" stroke-linecap="round" />
+<line class="tanya-scan" x1="600" y1="154" x2="620" y2="154" stroke="#3478f6" stroke-opacity="0.24" stroke-width="1.4" stroke-linecap="round" />
+<line x1="36" y1="181" x2="352" y2="181" stroke="#9299a3" stroke-opacity="0.09" stroke-width="1.2" stroke-dasharray="3 4" />
+<path d="M36 179 L92 177 L146 180 L204 174 L260 176 L312 171 L352 173" fill="none" stroke="#3478f6" stroke-opacity="0.18" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<!-- Micro: AmbientSoundwaves -->
+<g class="bg-4">
+<rect x="0" y="0" width="840" height="228" fill="url(#micro-glow)" />
+<g class="wave-a">
+<path d="M0 114 Q105 70 210 114 T420 114 T630 114 T840 114 T1050 114 T1260 114 T1470 114 T1680 114 L1680 228 L0 228 Z" fill="url(#micro-wave-fill)" />
+<path d="M0 114 Q105 70 210 114 T420 114 T630 114 T840 114 T1050 114 T1260 114 T1470 114 T1680 114" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1.4" />
+</g>
+<g class="wave-b">
+<path d="M0 124 Q70 92 140 124 T280 124 T420 124 T560 124 T700 124 T840 124 T980 124 T1120 124 T1260 124 T1400 124 T1540 124 T1680 124" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.1" />
+</g>
+<g class="wave-c">
+<path d="M0 102 Q52.5 80 105 102 T210 102 T315 102 T420 102 T525 102 T630 102 T735 102 T840 102 T945 102 T1050 102 T1155 102 T1260 102 T1365 102 T1470 102 T1575 102 T1680 102" fill="none" stroke="#ffffff" stroke-opacity="0.09" stroke-width="0.9" />
+</g>
+</g>
+</g>
+</g>
+<!-- Synchronized phase progress bar + subtle transition sheen wipe -->
+<g clip-path="url(#card-clip)">
+<g transform="translate(0, 0)">
+<rect class="hero-progress" x="0" y="0" width="840" height="2.5" />
+</g>
+<rect class="hero-sweep" x="-180" y="0" width="180" height="228" />
+</g>
+<!-- Status pill -->
+<rect class="hero-pill" x="36" y="30" width="224" height="28" rx="14" />
+<text x="148" y="48" text-anchor="middle" class="sans hero-muted" font-size="12" font-weight="500">Disponível · Estágio ou Dev Jr</text>
+<!-- Main identity -->
+<text x="36" y="106" class="sans hero-title" font-size="34" font-weight="700" letter-spacing="-0.6">André Araújo</text>
+<text x="36" y="136" class="sans hero-muted" font-size="16" font-weight="500">Dev em formação · Web, Sistemas &amp; Automação</text>
+<text x="36" y="166" class="sans hero-faint" font-size="13" font-weight="400">JavaScript · Node.js · Java · C · GML · Batch</text>
+<!-- Bottom hairline + caption -->
+<line class="hero-divider" x1="36" y1="188" x2="640" y2="188" stroke-width="1" />
+<text x="36" y="206" class="sans hero-faint" font-size="11.5" font-weight="500">Apps no ar, extensões, jogos 2D e sistemas internos</text>
+<!-- Centered logo stage -->
+<g transform="translate(742, 98)">
+<!-- Slot 1: Violet (exact 4-loop knot, crisper base) -->
+<g class="slot-1">
+<g transform="scale(1.75)">
+<g class="violet-spin">
+<g transform="translate(-20, -20)">
+<g opacity="0.22" transform="translate(20 20) scale(0.78) rotate(45) translate(-20 -20)" fill="none" stroke="#16181d" stroke-width="4.9" stroke-linecap="butt">
+<path pathLength="1" d="M15.5,20 V9.5 A6,6 0 1 0 9.5,15.5 H11" />
+<path pathLength="1" d="M15.5,20 V9.5 A6,6 0 1 0 9.5,15.5 H11" transform="rotate(90 20 20)" />
+<path pathLength="1" d="M15.5,20 V9.5 A6,6 0 1 0 9.5,15.5 H11" transform="rotate(180 20 20)" />
+<path pathLength="1" d="M15.5,20 V9.5 A6,6 0 1 0 9.5,15.5 H11" transform="rotate(270 20 20)" />
+</g>
+<g class="violet-traco" transform="translate(20 20) scale(0.78) rotate(45) translate(-20 -20)" fill="none" stroke="#16181d" stroke-width="4.9" stroke-linecap="butt">
+<path pathLength="1" d="M15.5,20 V9.5 A6,6 0 1 0 9.5,15.5 H11" />
+<path pathLength="1" d="M15.5,20 V9.5 A6,6 0 1 0 9.5,15.5 H11" transform="rotate(90 20 20)" />
+<path pathLength="1" d="M15.5,20 V9.5 A6,6 0 1 0 9.5,15.5 H11" transform="rotate(180 20 20)" />
+<path pathLength="1" d="M15.5,20 V9.5 A6,6 0 1 0 9.5,15.5 H11" transform="rotate(270 20 20)" />
+</g>
+</g>
+</g>
+</g>
+</g>
+<!-- Slot 2: Hype (Pulso live beacon) -->
+<g class="slot-2">
+<circle class="hype-pulse" cx="0" cy="0" r="14" fill="none" stroke="#6D4AFF" stroke-width="2.6" />
+<circle cx="0" cy="0" r="18" fill="none" stroke="#16132B" opacity="0.16" stroke-width="1.6" />
+<g transform="rotate(45)">
+<rect x="-10" y="-10" width="20" height="20" rx="5" fill="#6D4AFF" />
+</g>
+<circle cx="0" cy="0" r="3.2" fill="#FFFFFF" />
+</g>
+<!-- Slot 3: Tanya (3-layer isometric stack) -->
+<g class="slot-3">
+<g transform="translate(0, -13)">
+<g class="tanya-l1">
+<g transform="scale(1 0.86) rotate(45)">
+<rect x="-18" y="-18" width="36" height="36" rx="9" fill="#8b9099" />
+</g>
+</g>
+</g>
+<g transform="translate(0, -1)">
+<g class="tanya-l2">
+<g transform="scale(1 0.86) rotate(45)">
+<rect x="-18" y="-18" width="36" height="36" rx="9" fill="#c9ccd1" />
+</g>
+</g>
+</g>
+<g transform="translate(0, 11)">
+<g class="tanya-l3">
+<g transform="scale(1 0.86) rotate(45)">
+<rect x="-18" y="-18" width="36" height="36" rx="9" fill="#f2f4f7" />
+</g>
+</g>
+</g>
+</g>
+<!-- Slot 4: Micro (exact 7-bar + 2-bridge waveform) -->
+<g class="slot-4">
+<g transform="scale(1.25) translate(-32, -24)" fill="#ffffff">
+<rect class="micro-bar mb-outer" x="4" y="19.5" width="4.8" height="9" rx="2.4" />
+<rect class="micro-bar mb-mid" x="12.6" y="14.5" width="4.8" height="19" rx="2.4" />
+<rect class="micro-bar mb-inner" x="21.2" y="10.5" width="4.8" height="27" rx="2.4" />
+<rect x="15" y="21.2" width="8.6" height="5.6" rx="1.2" />
+<rect class="micro-bar mb-center" x="29.6" y="5.5" width="4.8" height="37" rx="2.4" />
+<rect class="micro-bar mb-inner" x="38" y="10.5" width="4.8" height="27" rx="2.4" />
+<rect class="micro-bar mb-mid" x="46.6" y="14.5" width="4.8" height="19" rx="2.4" />
+<rect x="40.4" y="21.2" width="8.6" height="5.6" rx="1.2" />
+<rect class="micro-bar mb-outer" x="55.2" y="19.5" width="4.8" height="9" rx="2.4" />
+</g>
+</g>
+</g>
+<!-- Vertical slot ticker captions -->
+<g clip-path="url(#caption-clip)">
+<g transform="translate(742, 184)">
+<g class="cap-1">
+<text x="0" y="0" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#545a66">Violet · Mapão &amp; Salas</text>
+</g>
+</g>
+<g transform="translate(742, 184)">
+<g class="cap-2">
+<text x="0" y="0" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#5A5675">Hype · Eventos ao Vivo</text>
+</g>
+</g>
+<g transform="translate(742, 184)">
+<g class="cap-3">
+<text x="0" y="0" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#9299a3">Tanya · Gestão de TI</text>
+</g>
+</g>
+<g transform="translate(742, 184)">
+<g class="cap-4">
+<text x="0" y="0" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#d4d4d4">Micro · Microfone LAN</text>
+</g>
+</g>
+</g>
 </svg>
