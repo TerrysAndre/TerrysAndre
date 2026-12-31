@@ -27,7 +27,7 @@ Faço **Ciência da Computação** na Estácio e construo sistemas voltados para
   </a>
 </div>
 
-Na extensão (MV3), o microfone segue ativo em segundo plano mesmo com o popup fechado · [Abrir aplicação →](https://micro-v10y.onrender.com/) *(em revisão na loja do Opera)*
+[Abrir aplicação →](https://micro-v10y.onrender.com/)
 
 ### Lucky Sorteios
 
@@ -38,6 +38,16 @@ Na extensão (MV3), o microfone segue ativo em segundo plano mesmo com o popup f
 </div>
 
 [Abrir aplicação →](https://luckysorteios.com.br/) · [Ver código no GitHub →](https://github.com/TerrysAndre/LuckySorteios)
+
+### Fuchalo 3D
+
+<div align="center">
+  <a href="https://fuchalo-3d.onrender.com/">
+    <img alt="Fuchalo 3D — Vitrine de peças em resina com inspeção 360°" src="./assets/fuchalo-banner.svg" width="840" />
+  </a>
+</div>
+
+[Abrir aplicação →](https://fuchalo-3d.onrender.com/)
 
 ### QuickMeal
 
