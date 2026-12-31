@@ -64,7 +64,9 @@ Faço **Ciência da Computação** na Estácio e construo sistemas voltados para
 Projetos privados de uso interno e em desenvolvimento.
 
 <div align="center">
-  <img alt="Sistemas internos e em desenvolvimento: Tanya, Violet e Hype" src="./assets/internal-systems.svg" width="840" />
+  <a href="https://www.linkedin.com/in/terrysdev/">
+    <img alt="Sistemas internos e em desenvolvimento: Tanya, Violet e Hype" src="./assets/internal-systems.svg" width="840" />
+  </a>
 </div>
 
 ## Jogos em GML (GameMaker)
