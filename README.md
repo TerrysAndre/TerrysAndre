@@ -51,8 +51,13 @@ Faço **Ciência da Computação** na Estácio e construo sistemas voltados para
 
 ### QuickMeal
 
-Projeto da faculdade para planejamento de refeições com sincronização em tempo real.  
-`Java` · `Spring Boot` · `Firebase Realtime Database` · `Railway` · [Ver código no GitHub →](https://github.com/TerrysAndre/QuickMeal-Java)
+<div align="center">
+  <a href="https://github.com/TerrysAndre/QuickMeal-Java">
+    <img alt="QuickMeal — Plataforma de gestão de delivery em Java e Spring Boot" src="./assets/quickmeal-banner.svg" width="840" />
+  </a>
+</div>
+
+[Ver código no GitHub →](https://github.com/TerrysAndre/QuickMeal-Java)
 
 ## Sistemas internos
 
