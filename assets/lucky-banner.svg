@@ -3,6 +3,7 @@
     <clipPath id="lucky-clip">
       <rect x="0" y="0" width="840" height="184" rx="18" />
     </clipPath>
+    <path id="clover-leaf" d="M1.5,-1.5 L1.5,-26 C1.5,-37 7.5,-43 15.5,-43 C22.5,-43 27.5,-37 26.5,-26.5 C37,-27.5 43,-22.5 43,-15.5 C43,-7.5 37,-1.5 26,-1.5 Z" />
     <linearGradient id="sheen-grad" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
       <stop offset="50%" stop-color="#ffffff" stop-opacity="0.30" />
@@ -16,7 +17,6 @@
       <stop offset="0%" stop-color="#a6e614" />
       <stop offset="100%" stop-color="#48a00a" />
     </linearGradient>
-    <!-- Inverted y for bottom leaves flipped via scale(..., -1) so bright stays on top -->
     <linearGradient id="grad-yellow" x1="0" y1="1" x2="0" y2="0">
       <stop offset="0%" stop-color="#ffd80a" />
       <stop offset="100%" stop-color="#f7a400" />
@@ -34,24 +34,18 @@
       <stop offset="100%" stop-color="#f69e00" />
     </linearGradient>
     <style>
-      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+      text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
       .serif { font-family: Georgia, 'Times New Roman', serif; }
       .clover-sway {
         transform-origin: 0px 0px;
         animation: clover-sway 3.4s ease-in-out infinite alternate;
       }
-      .sparkle-1 {
-        transform-box: fill-box;
-        transform-origin: center;
-        animation: sparkle-twinkle 2.2s ease-in-out 0s infinite alternate;
+      .sparkle {
+        transform-origin: 0px 0px;
+        animation: sparkle-twinkle 2.2s ease-in-out infinite alternate;
       }
-      .sparkle-2 {
-        transform-box: fill-box;
-        transform-origin: center;
-        animation: sparkle-twinkle 2.2s ease-in-out 0.6s infinite alternate;
-      }
-      .sheen-slash { opacity: 0; animation: card-sheen 7.5s ease-in-out 1.4s infinite; }
-
+      .sparkle-2 { animation-delay: -0.6s; }
+      .sheen-slash { opacity: 0; animation: card-sheen 7.5s ease-in-out 1.5s infinite; }
       @keyframes clover-sway {
         from { transform: rotate(-3deg); }
         to { transform: rotate(3deg); }
@@ -67,63 +61,46 @@
         100% { transform: translateX(1240px); opacity: 0; }
       }
       @media (prefers-reduced-motion: reduce) {
-        .clover-sway, .sparkle-1, .sparkle-2, .sheen-slash {
+        .clover-sway, .sparkle, .sheen-slash {
           animation: none !important;
           transform: none !important;
         }
-        .sparkle-1, .sparkle-2 { opacity: 1 !important; }
+        .sparkle { opacity: 1 !important; }
         .sheen-slash { opacity: 0 !important; }
       }
     </style>
   </defs>
 
-  <!-- Classic cream & gold card (Lucky Sorteios real palette, borderless) -->
   <rect x="0" y="0" width="840" height="184" rx="18" fill="#fdf7eb" />
 
-  <!-- Smooth concave golden sparkles -->
-  <g transform="translate(134, 46)">
-    <path class="sparkle-1" d="M 0,-9 Q 1.5,-1.5 9,0 Q 1.5,1.5 0,9 Q -1.5,1.5 -9,0 Q -1.5,-1.5 0,-9 Z" fill="url(#grad-star)" />
-  </g>
-  <g transform="translate(147, 60)">
-    <path class="sparkle-2" d="M 0,-6 Q 1,-1 6,0 Q 1,1 0,6 Q -1,1 -6,0 Q -1,-1 0,-6 Z" fill="url(#grad-star)" />
-  </g>
-
-  <!-- Animated 4-leaf heart clover matching the real Lucky Sorteios logo -->
-  <g transform="translate(94, 90)">
-    <g class="clover-sway">
-      <!-- Tapered curved golden teardrop stem -->
-      <path d="M -0.5,24 C 1,33 -1,42 -5.5,48.5 C -8,51.5 -11.5,50 -10.5,46.5 C -8.5,42 -3.5,36 -0.5,24 Z" fill="url(#grad-stem)" />
-      <!-- Top-left: royal blue -->
-      <g transform="scale(-1, 1)">
-        <path d="M1.5,-1.5 L1.5,-26 C1.5,-37 7.5,-43 15.5,-43 C22.5,-43 27.5,-37 26.5,-26.5 C37,-27.5 43,-22.5 43,-15.5 C43,-7.5 37,-1.5 26,-1.5 Z" fill="url(#grad-blue)" />
-      </g>
-      <!-- Top-right: lime green -->
-      <path d="M1.5,-1.5 L1.5,-26 C1.5,-37 7.5,-43 15.5,-43 C22.5,-43 27.5,-37 26.5,-26.5 C37,-27.5 43,-22.5 43,-15.5 C43,-7.5 37,-1.5 26,-1.5 Z" fill="url(#grad-green)" />
-      <!-- Bottom-left: yellow -->
-      <g transform="scale(-1, -1)">
-        <path d="M1.5,-1.5 L1.5,-26 C1.5,-37 7.5,-43 15.5,-43 C22.5,-43 27.5,-37 26.5,-26.5 C37,-27.5 43,-22.5 43,-15.5 C43,-7.5 37,-1.5 26,-1.5 Z" fill="url(#grad-yellow)" />
-      </g>
-      <!-- Bottom-right: cyan -->
-      <g transform="scale(1, -1)">
-        <path d="M1.5,-1.5 L1.5,-26 C1.5,-37 7.5,-43 15.5,-43 C22.5,-43 27.5,-37 26.5,-26.5 C37,-27.5 43,-22.5 43,-15.5 C43,-7.5 37,-1.5 26,-1.5 Z" fill="url(#grad-cyan)" />
-      </g>
-    </g>
-  </g>
-
-  <!-- Subtle diagonal sheen -->
   <g clip-path="url(#lucky-clip)">
     <polygon class="sheen-slash" points="-220,0 -70,0 -140,184 -290,184" fill="url(#sheen-grad)" />
   </g>
 
-  <!-- Main copy -->
-  <text x="190" y="62" font-size="26" font-weight="700" letter-spacing="-0.4">
-    <tspan class="sans" fill="#24231f">Lucky </tspan><tspan class="serif" font-style="italic" fill="#a0773b">Sorteios</tspan>
-  </text>
-  <text x="190" y="88" class="sans" font-size="13.5" font-weight="400" fill="#575146">Sorteios em 6 modos: lista, intervalo, roleta ponderada, chaves, moeda e times.</text>
-  <text x="190" y="110" class="sans" font-size="12" font-weight="400" fill="#746e63">7 temas visuais · crypto.getRandomValues · Importação CSV/XLSX · Histórico local</text>
+  <g transform="translate(134, 46)">
+    <path class="sparkle" d="M 0,-9 Q 1.5,-1.5 9,0 Q 1.5,1.5 0,9 Q -1.5,1.5 -9,0 Q -1.5,-1.5 0,-9 Z" fill="url(#grad-star)" />
+  </g>
+  <g transform="translate(147, 60)">
+    <path class="sparkle sparkle-2" d="M 0,-6 Q 1,-1 6,0 Q 1,1 0,6 Q -1,1 -6,0 Q -1,-1 0,-6 Z" fill="url(#grad-star)" />
+  </g>
 
-  <!-- Action pill + stack caption -->
+  <g transform="translate(94, 90)">
+    <g class="clover-sway">
+      <path d="M -0.5,24 C 1,33 -1,42 -5.5,48.5 C -8,51.5 -11.5,50 -10.5,46.5 C -8.5,42 -3.5,36 -0.5,24 Z" fill="url(#grad-stem)" />
+      <use href="#clover-leaf" fill="url(#grad-blue)" transform="scale(-1, 1)" />
+      <use href="#clover-leaf" fill="url(#grad-green)" />
+      <use href="#clover-leaf" fill="url(#grad-yellow)" transform="scale(-1, -1)" />
+      <use href="#clover-leaf" fill="url(#grad-cyan)" transform="scale(1, -1)" />
+    </g>
+  </g>
+
+  <text x="190" y="62" font-size="26" font-weight="700" letter-spacing="-0.4">
+    <tspan fill="#24231f">Lucky </tspan><tspan class="serif" font-style="italic" fill="#a0773b">Sorteios</tspan>
+  </text>
+  <text x="190" y="88" font-size="13.5" font-weight="400" fill="#575146">Sorteios em 6 modos: lista, intervalo, roleta ponderada, chaves, moeda e times.</text>
+  <text x="190" y="110" font-size="12" font-weight="400" fill="#746e63">7 temas visuais · crypto.getRandomValues · Importação CSV/XLSX · Histórico local</text>
+
   <rect x="190" y="130" width="238" height="30" rx="15" fill="#24231f" />
-  <text x="309" y="149" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#f8eddb">Acessar luckysorteios.com.br →</text>
-  <text x="812" y="149" text-anchor="end" class="sans" font-size="11.5" font-weight="500" fill="#746e63">JavaScript · HTML · CSS · Node.js · Express</text>
+  <text x="309" y="149" text-anchor="middle" font-size="12" font-weight="600" fill="#f8eddb">Acessar luckysorteios.com.br →</text>
+  <text x="812" y="149" text-anchor="end" font-size="11.5" font-weight="500" fill="#746e63">JavaScript · HTML · CSS · Node.js · Express</text>
 </svg>

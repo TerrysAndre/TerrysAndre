@@ -1,88 +1,58 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="152" viewBox="0 0 840 152" role="img" aria-label="Stack e ferramentas">
   <defs>
     <style>
-      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
-      .tile-1 { animation: content-in 520ms cubic-bezier(0.2, 0.75, 0.25, 1) 60ms both; }
-      .tile-2 { animation: content-in 520ms cubic-bezier(0.2, 0.75, 0.25, 1) 140ms both; }
-      .tile-3 { animation: content-in 520ms cubic-bezier(0.2, 0.75, 0.25, 1) 220ms both; }
-
-      @keyframes content-in {
-        from { opacity: 0; transform: translateY(8px); }
-        to { opacity: 1; transform: translateY(0); }
-      }
-      @media (prefers-reduced-motion: reduce) {
-        .tile-1, .tile-2, .tile-3 {
-          animation: none !important;
-          opacity: 1 !important;
-          transform: none !important;
-        }
-      }
+      text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+      .card { fill: #f4f5f7; }
+      .card-title { font-size: 13px; font-weight: 600; fill: #16181d; }
+      .pill { fill: #ffffff; }
+      .pill-text { font-size: 12px; font-weight: 500; fill: #16181d; text-anchor: middle; }
     </style>
   </defs>
 
-  <!-- Col 1: Web & Back-end (standalone borderless light card) -->
-  <g class="tile-1">
-    <rect x="0" y="2" width="268" height="148" rx="16" fill="#f4f5f7" />
-    <text x="18" y="30" class="sans" font-size="13" font-weight="600" fill="#16181d">Web &amp; Back-end</text>
-
-    <rect x="18" y="44" width="96" height="26" rx="8" fill="#ffffff" />
-    <text x="66" y="61" text-anchor="middle" class="sans" font-size="12" font-weight="500" fill="#16181d">JavaScript</text>
-
-    <rect x="122" y="44" width="76" height="26" rx="8" fill="#ffffff" />
-    <text x="160" y="61" text-anchor="middle" class="sans" font-size="12" font-weight="500" fill="#16181d">Node.js</text>
-
-    <rect x="18" y="76" width="76" height="26" rx="8" fill="#ffffff" />
-    <text x="56" y="93" text-anchor="middle" class="sans" font-size="12" font-weight="500" fill="#16181d">Express</text>
-
-    <rect x="102" y="76" width="64" height="26" rx="8" fill="#ffffff" />
-    <text x="134" y="93" text-anchor="middle" class="sans" font-size="12" font-weight="500" fill="#16181d">HTML</text>
-
-    <rect x="174" y="76" width="56" height="26" rx="8" fill="#ffffff" />
-    <text x="202" y="93" text-anchor="middle" class="sans" font-size="12" font-weight="500" fill="#16181d">CSS</text>
-
-    <rect x="18" y="108" width="60" height="26" rx="8" fill="#ffffff" />
-    <text x="48" y="125" text-anchor="middle" class="sans" font-size="12" font-weight="500" fill="#16181d">Java</text>
-
-    <rect x="86" y="108" width="102" height="26" rx="8" fill="#ffffff" />
-    <text x="137" y="125" text-anchor="middle" class="sans" font-size="12" font-weight="500" fill="#16181d">Spring Boot</text>
+  <g transform="translate(0, 0)">
+    <rect class="card" x="0" y="2" width="268" height="148" rx="16" />
+    <text class="card-title" x="18" y="30">Web &amp; Back-end</text>
+    <rect class="pill" x="18" y="44" width="96" height="26" rx="8" />
+    <text class="pill-text" x="66" y="61">JavaScript</text>
+    <rect class="pill" x="122" y="44" width="76" height="26" rx="8" />
+    <text class="pill-text" x="160" y="61">Node.js</text>
+    <rect class="pill" x="18" y="76" width="76" height="26" rx="8" />
+    <text class="pill-text" x="56" y="93">Express</text>
+    <rect class="pill" x="102" y="76" width="64" height="26" rx="8" />
+    <text class="pill-text" x="134" y="93">HTML</text>
+    <rect class="pill" x="174" y="76" width="56" height="26" rx="8" />
+    <text class="pill-text" x="202" y="93">CSS</text>
+    <rect class="pill" x="18" y="108" width="60" height="26" rx="8" />
+    <text class="pill-text" x="48" y="125">Java</text>
+    <rect class="pill" x="86" y="108" width="102" height="26" rx="8" />
+    <text class="pill-text" x="137" y="125">Spring Boot</text>
   </g>
 
-  <!-- Col 2: Sistemas, Jogos & Scripts -->
-  <g class="tile-2">
-    <rect x="286" y="2" width="268" height="148" rx="16" fill="#f4f5f7" />
-    <text x="304" y="30" class="sans" font-size="13" font-weight="600" fill="#16181d">Sistemas, Jogos &amp; Scripts</text>
-
-    <rect x="304" y="44" width="46" height="26" rx="8" fill="#ffffff" />
-    <text x="327" y="61" text-anchor="middle" class="sans" font-size="12" font-weight="500" fill="#16181d">C</text>
-
-    <rect x="358" y="44" width="62" height="26" rx="8" fill="#ffffff" />
-    <text x="389" y="61" text-anchor="middle" class="sans" font-size="12" font-weight="500" fill="#16181d">GML</text>
-
-    <rect x="304" y="76" width="100" height="26" rx="8" fill="#ffffff" />
-    <text x="354" y="93" text-anchor="middle" class="sans" font-size="12" font-weight="500" fill="#16181d">GameMaker</text>
-
-    <rect x="412" y="76" width="106" height="26" rx="8" fill="#ffffff" />
-    <text x="465" y="93" text-anchor="middle" class="sans" font-size="12" font-weight="500" fill="#16181d">.bat (Batch)</text>
+  <g transform="translate(286, 0)">
+    <rect class="card" x="0" y="2" width="268" height="148" rx="16" />
+    <text class="card-title" x="18" y="30">Sistemas, Jogos &amp; Scripts</text>
+    <rect class="pill" x="18" y="44" width="46" height="26" rx="8" />
+    <text class="pill-text" x="41" y="61">C</text>
+    <rect class="pill" x="72" y="44" width="62" height="26" rx="8" />
+    <text class="pill-text" x="103" y="61">GML</text>
+    <rect class="pill" x="18" y="76" width="100" height="26" rx="8" />
+    <text class="pill-text" x="68" y="93">GameMaker</text>
+    <rect class="pill" x="126" y="76" width="106" height="26" rx="8" />
+    <text class="pill-text" x="179" y="93">.bat (Batch)</text>
   </g>
 
-  <!-- Col 3: Dados, Git & Deploy -->
-  <g class="tile-3">
-    <rect x="572" y="2" width="268" height="148" rx="16" fill="#f4f5f7" />
-    <text x="590" y="30" class="sans" font-size="13" font-weight="600" fill="#16181d">Dados, Git &amp; Deploy</text>
-
-    <rect x="590" y="44" width="54" height="26" rx="8" fill="#ffffff" />
-    <text x="617" y="61" text-anchor="middle" class="sans" font-size="12" font-weight="500" fill="#16181d">Git</text>
-
-    <rect x="652" y="44" width="74" height="26" rx="8" fill="#ffffff" />
-    <text x="689" y="61" text-anchor="middle" class="sans" font-size="12" font-weight="500" fill="#16181d">GitHub</text>
-
-    <rect x="590" y="76" width="136" height="26" rx="8" fill="#ffffff" />
-    <text x="658" y="93" text-anchor="middle" class="sans" font-size="12" font-weight="500" fill="#16181d">Firebase Realtime</text>
-
-    <rect x="590" y="108" width="78" height="26" rx="8" fill="#ffffff" />
-    <text x="629" y="125" text-anchor="middle" class="sans" font-size="12" font-weight="500" fill="#16181d">Railway</text>
-
-    <rect x="676" y="108" width="74" height="26" rx="8" fill="#ffffff" />
-    <text x="713" y="125" text-anchor="middle" class="sans" font-size="12" font-weight="500" fill="#16181d">Render</text>
+  <g transform="translate(572, 0)">
+    <rect class="card" x="0" y="2" width="268" height="148" rx="16" />
+    <text class="card-title" x="18" y="30">Dados, Git &amp; Deploy</text>
+    <rect class="pill" x="18" y="44" width="54" height="26" rx="8" />
+    <text class="pill-text" x="45" y="61">Git</text>
+    <rect class="pill" x="80" y="44" width="74" height="26" rx="8" />
+    <text class="pill-text" x="117" y="61">GitHub</text>
+    <rect class="pill" x="18" y="76" width="136" height="26" rx="8" />
+    <text class="pill-text" x="86" y="93">Firebase Realtime</text>
+    <rect class="pill" x="18" y="108" width="78" height="26" rx="8" />
+    <text class="pill-text" x="57" y="125">Railway</text>
+    <rect class="pill" x="104" y="108" width="74" height="26" rx="8" />
+    <text class="pill-text" x="141" y="125">Render</text>
   </g>
 </svg>

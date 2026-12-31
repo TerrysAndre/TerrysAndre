@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img alt="André Araújo — Portfólio com temas Tanya, Micro, Violet e Hype" src="./assets/hero-dark.svg" width="840" />
+    <img alt="André Araújo — Portfólio interativo (Tanya, Micro, Violet e Hype)" src="./assets/hero-dark.svg" width="840" />
   </picture>
 </div>
 
@@ -23,7 +23,7 @@ Faço **Ciência da Computação** na Estácio e construo sistemas voltados para
 
 <div align="center">
   <a href="https://micro-v10y.onrender.com/">
-    <img alt="Micro — Microfone LAN via WebRTC e Extensão para Opera" src="./assets/micro-banner.svg" width="840" />
+    <img alt="Micro — Microfone LAN via WebRTC (Web e Extensão Chrome/Opera)" src="./assets/micro-banner.svg" width="840" />
   </a>
 </div>
 
@@ -90,5 +90,5 @@ Projetos privados de uso interno e em desenvolvimento.
 ## Contato
 
 [![Email](https://img.shields.io/badge/Email-terrysandref%40gmail.com-1d222a?style=flat&labelColor=12151a&logo=gmail&logoColor=f2f4f7)](mailto:terrysandref@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-linkedin.com%2Fin%2Fterrysdev-1d222a?style=flat&labelColor=12151a&logo=linkedin&logoColor=3478f6)](https://www.linkedin.com/in/terrysdev/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-linkedin.com%2Fin%2Fterrysdev-1d222a?style=flat&labelColor=12151a&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM0NzhmNiI%2BPHBhdGggZD0iTTQuOTggMy41YTIuNDggMi40OCAwIDEgMSAwIDQuOTYgMi40OCAyLjQ4IDAgMCAxIDAtNC45NnpNMyA5aDR2MTJIM1Y5em03IDBoMy44djEuN2guMWMuNS0xIDEuOC0yIDMuOC0yIDQgMCA0LjggMi42IDQuOCA2LjFWMjFoLTR2LTUuNWMwLTEuMyAwLTMtMS44LTNzLTIuMSAxLjQtMi4xIDIuOVYyMWgtNFY5eiIvPjwvc3ZnPg%3D%3D)](https://www.linkedin.com/in/terrysdev/)
 [![itch.io](https://img.shields.io/badge/itch.io-terrysandre.itch.io-1d222a?style=flat&labelColor=12151a&logo=itch.io&logoColor=fa5c5c)](https://terrysandre.itch.io)

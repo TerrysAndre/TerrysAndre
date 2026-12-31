@@ -14,25 +14,21 @@
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
     </linearGradient>
     <style>
-      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
-      .qm-ring-1 {
-        transform-box: fill-box;
-        transform-origin: center;
-        animation: qm-pulse 6s ease-in-out infinite;
-      }
+      text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+      .qm-ring { animation: qm-pulse 6s ease-in-out infinite; }
+      .qm-ring-1 { transform-origin: 760px 24px; }
       .qm-ring-2 {
-        transform-box: fill-box;
-        transform-origin: center;
-        animation: qm-pulse 8s ease-in-out 1.4s infinite;
+        transform-origin: 655px 174px;
+        animation-duration: 8s;
+        animation-delay: -1.4s;
       }
       .qm-float {
         animation: qm-float 4.6s ease-in-out infinite alternate;
       }
       .sheen-slash {
         opacity: 0;
-        animation: card-sheen 7.5s ease-in-out 3.8s infinite;
+        animation: card-sheen 7.5s ease-in-out 3.0s infinite;
       }
-
       @keyframes qm-pulse {
         0%, 100% { transform: scale(1); opacity: 0.9; }
         50% { transform: scale(1.06); opacity: 1; }
@@ -48,7 +44,7 @@
         100% { transform: translateX(1240px); opacity: 0; }
       }
       @media (prefers-reduced-motion: reduce) {
-        .qm-ring-1, .qm-ring-2, .qm-float, .sheen-slash {
+        .qm-ring, .qm-float, .sheen-slash {
           animation: none !important;
           transform: none !important;
         }
@@ -57,28 +53,21 @@
     </style>
   </defs>
 
-  <!-- QuickMeal crimson gradient card (borderless) -->
   <rect x="0" y="0" width="840" height="184" rx="18" fill="url(#qm-bg)" />
 
-  <!-- Subtle pulsing decorative circles from homeC.css + diagonal sheen -->
   <g clip-path="url(#qm-clip)">
-    <circle class="qm-ring-1" cx="760" cy="24" r="120" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1.4" />
-    <circle class="qm-ring-2" cx="655" cy="174" r="72" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.2" />
+    <circle class="qm-ring qm-ring-1" cx="760" cy="24" r="120" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1.4" />
+    <circle class="qm-ring qm-ring-2" cx="655" cy="174" r="72" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.2" />
     <polygon class="sheen-slash" points="-220,0 -70,0 -140,184 -290,184" fill="url(#sheen-grad)" />
   </g>
 
-  <!-- Left QuickMeal delivery courier with serving tray icon (exact cutout from quickmeal logo.png) -->
-  <g class="qm-float">
-    <image x="44" y="50" width="104" height="84" preserveAspectRatio="xMidYMid meet" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAANwAAACoCAMAAAC8N3BkAAAAP1BMVEVMaXH////////////////////////////////////////////////////////////////////////////////u4+wCAAAAFHRSTlMADwkDGb2L6vrczjebalh69CdHq/fmPo8AAAAJcEhZcwAAA+gAAAPoAbV7UmsAAAlwSURBVHja3V3Zkps6EDVol9DO/39rWngcj20WiQEE7pebW+Vyciypl9Pb7VYugUrGHBOSdDr49vYtgrAKwUbhnGMDOqtN8M03QGsbRWX/IdH45vLn12jp+Ce2nnMWzbXRtYawMWiDOBENvi620Qv5+/hk9wLPB6M7qi5xI0PsF0VShYYPexV0R4TjJFwBm2F9jkTVNlhpSthwVakqeYmovUuTBM9K08DnEEKbYLOuzxNCu4fSIeaGCo2MSWItpTRG8lvkU9KfSaRag4n1APOvABvKMrH1nN2hOapwu3xUAEjbrosJixSCPcQNwh2fEJc+JAAlibGj1Fowt2qVQmvzsf2IoMZPf92tSWekbUKVMLGEoV8pfPAmQMChuIMMvuAwW12I7U1t/r4CXiljNY1wtwBTv7EkoINPaILCeQhVETYniBn93hZ70DRRsn53cWB1bch4FzcVi743hilb0h2B69cxgluxeCltyTfGMO5keogjHO8Plm4xvCHZ38U6M/WWcXc4MkbokgeBaO6/SkY7oyEDJeJAZCJFmoumQZFsNfL8LtTgkTdniWAHnN+gMG3ICTHzTJwj4f9TA6dIWTv23ThF8H8waUsaJBl3Jzqda82xzHq44ZcT5CFO70VAox5JA7FClMLtcGCCEAteCnidKDeEY1lq5P+xeQ2GzCXvq50M5sGQg4NiOyK3wMgk+F/JaivwNNsSR7OJS38/3AL/61nFH63ByfydR7fkJmtwkcEDG/yvktvn4FUNPiV4leBT+nUcFRYL8SnR/+83VvbXHRY+9/dLrjMdvMwf5198yE84MEjsQCyclMe3vwUEfl4tPUNR1PhX1cNC8a+JIEjwEOaGe+TzEPj/FXcu48mFmdvCrH8Giyq++R8urLoqaFq2Z7smwUmjmqfaiR/6z5mzc5nYTnnH9v/BtMCWjNgLp88OztMJp009qQFNRq0F12cn+nw3Eg9Kiv9HaIpOqVNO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" />
-  </g>
+  <image class="qm-float" x="44" y="50" width="104" height="84" preserveAspectRatio="xMidYMid meet" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAANwAAACoCAMAAAC8N3BkAAAAP1BMVEVMaXH////////////////////////////////////////////////////////////////////////////////u4+wCAAAAFHRSTlMADwkDGb2L6vrczjebalh69CdHq/fmPo8AAAAJcEhZcwAAA+gAAAPoAbV7UmsAAAlwSURBVHja3V3Zkps6EDVol9DO/39rWngcj20WiQEE7pebW+Vyciypl9Pb7VYugUrGHBOSdDr49vYtgrAKwUbhnGMDOqtN8M03QGsbRWX/IdH45vLn12jp+Ce2nnMWzbXRtYawMWiDOBENvi620Qv5+/hk9wLPB6M7qi5xI0PsF0VShYYPexV0R4TjJFwBm2F9jkTVNlhpSthwVakqeYmovUuTBM9K08DnEEKbYLOuzxNCu4fSIeaGCo2MSWItpTRG8lvkU9KfSaRag4n1APOvABvKMrH1nN2hOapwu3xUAEjbrosJixSCPcQNwh2fEJc+JAAlibGj1Fowt2qVQmvzsf2IoMZPf92tSWekbUKVMLGEoV8pfPAmQMChuIMMvuAwW12I7U1t/r4CXiljNY1wtwBTv7EkoINPaILCeQhVETYniBn93hZ70DRRsn53cWB1bch4FzcVi743hilb0h2B69cxgluxeCltyTfGMO5keogjHO8Plm4xvCHZ38U6M/WWcXc4MkbokgeBaO6/SkY7oyEDJeJAZCJFmoumQZFsNfL8LtTgkTdniWAHnN+gMG3ICTHzTJwj4f9TA6dIWTv23ThF8H8waUsaJBl3Jzqda82xzHq44ZcT5CFO70VAox5JA7FClMLtcGCCEAteCnidKDeEY1lq5P+xeQ2GzCXvq50M5sGQg4NiOyK3wMgk+F/JaivwNNsSR7OJS38/3AL/61nFH63ByfydR7fkJmtwkcEDG/yvktvn4FUNPiV4leBT+nUcFRYL8SnR/+83VvbXHRY+9/dLrjMdvMwf5198yE84MEjsQCyclMe3vwUEfl4tPUNR1PhX1cNC8a+JIEjwEOaGe+TzEPj/FXcu48mFmdvCrH8Giyq++R8urLoqaFq2Z7smwUmjmqfaiR/6z5mzc5nYTnnH9v/BtMCWjNgLp88OztMJp009qQFNRq0F12cn+nw3Eg9Kiv9HaIpOqVNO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" />
 
-  <!-- Main copy -->
-  <text x="190" y="62" class="sans" font-size="26" font-weight="700" letter-spacing="-0.4" fill="#ffffff">QuickMeal</text>
-  <text x="190" y="88" class="sans" font-size="13.5" font-weight="400" fill="#ffe5e9">Plataforma de gestão de delivery para restaurantes e pedidos online.</text>
-  <text x="190" y="110" class="sans" font-size="12" font-weight="400" fill="#ffd1d8">Painel do restaurante · Cardápio, cupons e carrinho · Firebase Realtime · Projeto acadêmico</text>
+  <text x="190" y="62" font-size="26" font-weight="700" letter-spacing="-0.4" fill="#ffffff">QuickMeal</text>
+  <text x="190" y="88" font-size="13.5" font-weight="400" fill="#ffe5e9">Plataforma de gestão de delivery para restaurantes e pedidos online.</text>
+  <text x="190" y="110" font-size="12" font-weight="400" fill="#ffd1d8">Painel do restaurante · Cardápio, cupons e carrinho · Firebase Realtime · Projeto acadêmico</text>
 
-  <!-- Action pill + stack caption -->
   <rect x="190" y="130" width="194" height="30" rx="15" fill="#ffffff" />
-  <text x="287" y="149" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#c91d38">Ver código no GitHub →</text>
-  <text x="812" y="149" text-anchor="end" class="sans" font-size="11.5" font-weight="500" fill="#ffe5e9">Java · Spring Boot · Thymeleaf · Firebase · Railway</text>
+  <text x="287" y="149" text-anchor="middle" font-size="12" font-weight="600" fill="#c91d38">Ver código no GitHub →</text>
+  <text x="812" y="149" text-anchor="end" font-size="11.5" font-weight="500" fill="#ffe5e9">Java · Spring Boot · Thymeleaf · Firebase · Railway</text>
 </svg>
